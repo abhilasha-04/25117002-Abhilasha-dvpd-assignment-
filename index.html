@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Old MGH Hostel Complaints: field notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Caveat:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div>
+      <h1>Old MGH complaints</h1>
+      <p class="hand" id="range">field notes, loading…</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filters">
+      <label>month <select id="f-month"></select></label>
+      <label>category <select id="f-category"></select></label>
+      <label>severity <select id="f-severity"></select></label>
+      <label>team <select id="f-team"></select></label>
+      <button id="reset" type="button">start over</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="notice" class="notice" hidden>
+      <p>Couldn't load <code>old_mgh_hostel_complaints_synthetic.csv</code>. Serve this folder with a local server (e.g. <code>npx serve</code>) or pick the file here:</p>
+      <input type="file" id="file" accept=".csv" />
+    </div>
+
+    <section class="board">
+      <!-- big numbers -->
+      <article class="cell hero dots">
+        <div class="numwrap">
+          <span class="big xl" id="k-total">0</span>
+          <svg class="scribble" viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true"><path d="M7 24 C 3 6, 42 -1, 72 3 C 99 7, 101 33, 70 39 C 38 45, 5 38, 9 14" /></svg>
+        </div>
+        <p class="cap">complaints logged by students of Old MGH</p>
+        <p class="note" id="n-total"></p>
+      </article>
+
+      <article class="cell">
+        <div class="numwrap"><span class="big xl" id="k-resolved">0</span></div>
+        <p class="cap">of complaints resolved</p>
+        <p class="note" id="n-resolved"></p>
+      </article>
+
+      <article class="cell">
+        <div class="numwrap"><span class="big" id="k-days">0</span><span class="unit">days</span></div>
+        <p class="cap">average time to resolve</p>
+        <p class="note" id="n-days"></p>
+      </article>
+
+      <article class="cell">
+        <div class="numwrap"><span class="big" id="k-resp">0</span><span class="unit">hours</span></div>
+        <p class="cap">average wait for a first response</p>
+        <p class="note" id="n-resp"></p>
+      </article>
+
+      <article class="cell">
+        <div class="numwrap"><span class="big" id="k-sat">0</span><span class="unit">/ 5</span></div>
+        <p class="cap">average student satisfaction</p>
+        <p class="note" id="n-sat"></p>
+        <div class="chart mini"><canvas id="c-sat"></canvas></div>
+      </article>
+
+      <article class="cell">
+        <div class="numwrap"><span class="big" id="k-repeat">0</span></div>
+        <p class="cap">repeat complaints, the same problem coming back</p>
+        <p class="note" id="n-repeat"></p>
+      </article>
+
+      <!-- sticky-note insight -->
+      <article class="cell full">
+        <p class="sticky" id="insight">Reading the notes…</p>
+      </article>
+
+      <!-- charts -->
+      <article class="cell full">
+        <h2>Complaints per month</h2>
+        <p class="note">blue = raised, sky = still open. The gap between them is the backlog.</p>
+        <div class="chart"><canvas id="c-month"></canvas></div>
+      </article>
+
+      <article class="cell">
+        <h2>Where it hurts: category × floor</h2>
+        <p class="note">bigger, darker dot = more complaints</p>
+        <div id="heatmap" class="heatmap"></div>
+      </article>
+
+      <article class="cell">
+        <h2>Complaints by category</h2>
+        <p class="note">the top one is circled in dark blue</p>
+        <div class="chart tall"><canvas id="c-category"></canvas></div>
+      </article>
+
+      <article class="cell">
+        <h2>How serious are they?</h2>
+        <p class="note">share of complaints by severity</p>
+        <div id="sev" class="sev"></div>
+      </article>
+
+      <article class="cell">
+        <h2>Days to resolve, by team</h2>
+        <p class="note">resolved complaints only, shorter is better</p>
+        <div class="chart"><canvas id="c-team"></canvas></div>
+      </article>
+
+      <article class="cell">
+        <h2>How complaints arrive</h2>
+        <p class="note">by channel</p>
+        <div class="chart"><canvas id="c-channel"></canvas></div>
+      </article>
+
+      <article class="cell">
+        <h2>Busiest days of the week</h2>
+        <p class="note">complaints raised on each weekday</p>
+        <div class="chart"><canvas id="c-dow"></canvas></div>
+      </article>
+
+      <article class="cell full">
+        <h2>Oldest open high-severity complaints</h2>
+        <p class="note">chase these first</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>Category</th><th>Floor</th><th>Team</th><th>Raised</th><th>Days open</th></tr></thead>
+            <tbody id="open-rows"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+    <p class="foot hand">* Data is synthetic. Open means not yet marked resolved.</p>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

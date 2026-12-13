@@ -1,0 +1,1001 @@
+complaint_id,hostel_name,complaint_date,month,day_of_week,floor,category,severity,complaint_channel,response_time_hours,assigned_team,repeat_complaint,resolved,resolution_days,closed_date,student_satisfaction_1_to_5,students_in_hostel
+MGH-0001,Old MGH,2026-07-20,2026-07,Monday,1,Pest Control,Medium,Phone,4,IT Support,0,1,1.0,2026-07-21,3,500
+MGH-0002,Old MGH,2026-07-20,2026-07,Monday,5,Mess/Food,High,Online Portal,3,Water Works,0,0,,,3,500
+MGH-0003,Old MGH,2026-07-20,2026-07,Monday,2,Security,Medium,Caretaker,6,Hostel Administration,0,0,,,3,500
+MGH-0004,Old MGH,2026-07-20,2026-07,Monday,1,Wi-Fi/Internet,Medium,Hostel Office,8,IT Support,1,1,7.0,2026-07-27,5,500
+MGH-0005,Old MGH,2026-07-20,2026-07,Monday,4,Wi-Fi/Internet,Medium,Online Portal,14,Water Works,0,1,3.0,2026-07-23,5,500
+MGH-0006,Old MGH,2026-07-20,2026-07,Monday,2,Laundry,Medium,Hostel Office,11,Maintenance,0,1,1.0,2026-07-21,3,500
+MGH-0007,Old MGH,2026-07-21,2026-07,Tuesday,5,Cleanliness,Medium,Online Portal,11,Maintenance,0,1,3.0,2026-07-24,4,500
+MGH-0008,Old MGH,2026-07-21,2026-07,Tuesday,6,Laundry,Medium,Hostel Office,3,Hostel Administration,0,1,0.0,2026-07-21,4,500
+MGH-0009,Old MGH,2026-07-21,2026-07,Tuesday,2,Wi-Fi/Internet,Low,Hostel Office,13,Maintenance,0,1,1.0,2026-07-22,5,500
+MGH-0010,Old MGH,2026-07-21,2026-07,Tuesday,3,Plumbing,Medium,Online Portal,24,Water Works,0,1,0.0,2026-07-21,3,500
+MGH-0011,Old MGH,2026-07-21,2026-07,Tuesday,2,Plumbing,Low,Hostel Office,43,Housekeeping,0,1,1.0,2026-07-22,3,500
+MGH-0012,Old MGH,2026-07-21,2026-07,Tuesday,1,Laundry,Low,Hostel Office,19,Water Works,0,1,1.0,2026-07-22,4,500
+MGH-0013,Old MGH,2026-07-22,2026-07,Wednesday,1,Plumbing,Medium,Caretaker,17,IT Support,0,1,8.0,2026-07-30,3,500
+MGH-0014,Old MGH,2026-07-22,2026-07,Wednesday,2,Cleanliness,Medium,Hostel Office,13,Maintenance,1,1,4.0,2026-07-26,5,500
+MGH-0015,Old MGH,2026-07-22,2026-07,Wednesday,2,Cleanliness,Medium,Online Portal,19,Housekeeping,0,1,0.0,2026-07-22,3,500
+MGH-0016,Old MGH,2026-07-22,2026-07,Wednesday,2,Electrical,Medium,Online Portal,18,Water Works,0,1,0.0,2026-07-22,4,500
+MGH-0017,Old MGH,2026-07-22,2026-07,Wednesday,1,Cleanliness,Low,Hostel Office,20,Hostel Administration,0,1,1.0,2026-07-23,5,500
+MGH-0018,Old MGH,2026-07-22,2026-07,Wednesday,6,Pest Control,High,Online Portal,6,Water Works,0,1,9.0,2026-07-31,4,500
+MGH-0019,Old MGH,2026-07-23,2026-07,Thursday,4,Plumbing,Low,Hostel Office,28,Hostel Administration,1,1,0.0,2026-07-23,3,500
+MGH-0020,Old MGH,2026-07-23,2026-07,Thursday,2,Laundry,Low,Phone,21,Hostel Administration,1,1,1.0,2026-07-24,2,500
+MGH-0021,Old MGH,2026-07-23,2026-07,Thursday,2,Mess/Food,Low,Hostel Office,18,Hostel Administration,1,0,,,1,500
+MGH-0022,Old MGH,2026-07-23,2026-07,Thursday,3,Cleanliness,Medium,Hostel Office,30,IT Support,1,0,,,1,500
+MGH-0023,Old MGH,2026-07-23,2026-07,Thursday,1,Electrical,High,Online Portal,4,Housekeeping,0,0,,,2,500
+MGH-0024,Old MGH,2026-07-23,2026-07,Thursday,6,Furniture,Medium,Caretaker,17,IT Support,0,1,3.0,2026-07-26,4,500
+MGH-0025,Old MGH,2026-07-23,2026-07,Thursday,2,Plumbing,Medium,Caretaker,29,Water Works,0,1,2.0,2026-07-25,3,500
+MGH-0026,Old MGH,2026-07-23,2026-07,Thursday,5,Cleanliness,Low,Caretaker,30,Housekeeping,0,1,0.0,2026-07-23,3,500
+MGH-0027,Old MGH,2026-07-24,2026-07,Friday,1,Other,Low,Phone,29,Water Works,0,1,1.0,2026-07-25,5,500
+MGH-0028,Old MGH,2026-07-24,2026-07,Friday,2,Other,Medium,Phone,10,Water Works,0,1,5.0,2026-07-29,3,500
+MGH-0029,Old MGH,2026-07-24,2026-07,Friday,2,Pest Control,Low,Online Portal,28,Electrical,0,1,3.0,2026-07-27,4,500
+MGH-0030,Old MGH,2026-07-24,2026-07,Friday,3,Cleanliness,Low,Caretaker,16,Hostel Administration,0,1,1.0,2026-07-25,4,500
+MGH-0031,Old MGH,2026-07-25,2026-07,Saturday,3,Water Supply,Medium,Online Portal,49,Hostel Administration,0,1,0.0,2026-07-25,1,500
+MGH-0032,Old MGH,2026-07-25,2026-07,Saturday,2,Water Supply,Low,Online Portal,6,IT Support,1,0,,,3,500
+MGH-0033,Old MGH,2026-07-25,2026-07,Saturday,6,Cleanliness,Medium,Phone,9,Electrical,0,1,1.0,2026-07-26,3,500
+MGH-0034,Old MGH,2026-07-25,2026-07,Saturday,5,Water Supply,Medium,Online Portal,15,Electrical,0,1,0.0,2026-07-25,4,500
+MGH-0035,Old MGH,2026-07-25,2026-07,Saturday,1,Plumbing,Low,Hostel Office,29,Hostel Administration,0,1,0.0,2026-07-25,4,500
+MGH-0036,Old MGH,2026-07-25,2026-07,Saturday,3,Electrical,Medium,Online Portal,8,Maintenance,0,1,1.0,2026-07-26,5,500
+MGH-0037,Old MGH,2026-07-25,2026-07,Saturday,4,Wi-Fi/Internet,Medium,Online Portal,2,Housekeeping,0,0,,,2,500
+MGH-0038,Old MGH,2026-07-26,2026-07,Sunday,4,Electrical,Medium,Caretaker,4,IT Support,0,1,5.0,2026-07-31,5,500
+MGH-0039,Old MGH,2026-07-26,2026-07,Sunday,1,Electrical,High,Online Portal,5,Electrical,0,0,,,1,500
+MGH-0040,Old MGH,2026-07-26,2026-07,Sunday,2,Laundry,Medium,Caretaker,1,Hostel Administration,0,0,,,2,500
+MGH-0041,Old MGH,2026-07-26,2026-07,Sunday,3,Other,Medium,Online Portal,16,IT Support,0,1,2.0,2026-07-28,5,500
+MGH-0042,Old MGH,2026-07-26,2026-07,Sunday,4,Furniture,Low,Phone,46,Maintenance,0,1,1.0,2026-07-27,4,500
+MGH-0043,Old MGH,2026-07-26,2026-07,Sunday,4,Laundry,Low,Hostel Office,36,Electrical,0,1,2.0,2026-07-28,4,500
+MGH-0044,Old MGH,2026-07-26,2026-07,Sunday,5,Other,Low,Caretaker,41,Housekeeping,0,1,1.0,2026-07-27,3,500
+MGH-0045,Old MGH,2026-07-26,2026-07,Sunday,1,Plumbing,Medium,Online Portal,2,Electrical,0,1,1.0,2026-07-27,3,500
+MGH-0046,Old MGH,2026-07-27,2026-07,Monday,5,Wi-Fi/Internet,Low,Hostel Office,17,Hostel Administration,0,0,,,1,500
+MGH-0047,Old MGH,2026-07-27,2026-07,Monday,1,Cleanliness,Low,Hostel Office,9,Housekeeping,0,1,1.0,2026-07-28,1,500
+MGH-0048,Old MGH,2026-07-27,2026-07,Monday,1,Plumbing,Medium,Hostel Office,2,IT Support,0,0,,,1,500
+MGH-0049,Old MGH,2026-07-27,2026-07,Monday,2,Pest Control,Low,Online Portal,14,IT Support,0,1,1.0,2026-07-28,1,500
+MGH-0050,Old MGH,2026-07-27,2026-07,Monday,5,Wi-Fi/Internet,Low,Phone,56,Electrical,0,0,,,2,500
+MGH-0051,Old MGH,2026-07-27,2026-07,Monday,5,Wi-Fi/Internet,Low,Caretaker,66,IT Support,1,1,1.0,2026-07-28,5,500
+MGH-0052,Old MGH,2026-07-28,2026-07,Tuesday,2,Electrical,Medium,Phone,5,Housekeeping,1,1,7.0,2026-08-04,4,500
+MGH-0053,Old MGH,2026-07-28,2026-07,Tuesday,5,Electrical,Medium,Online Portal,11,Maintenance,0,1,3.0,2026-07-31,4,500
+MGH-0054,Old MGH,2026-07-28,2026-07,Tuesday,2,Mess/Food,Low,Online Portal,28,Housekeeping,0,1,1.0,2026-07-29,1,500
+MGH-0055,Old MGH,2026-07-28,2026-07,Tuesday,1,Plumbing,Low,Caretaker,17,IT Support,0,0,,,1,500
+MGH-0056,Old MGH,2026-07-28,2026-07,Tuesday,6,Electrical,Medium,Caretaker,24,Maintenance,1,1,1.0,2026-07-29,4,500
+MGH-0057,Old MGH,2026-07-29,2026-07,Wednesday,4,Cleanliness,High,Online Portal,3,Water Works,0,1,0.0,2026-07-29,5,500
+MGH-0058,Old MGH,2026-07-29,2026-07,Wednesday,6,Wi-Fi/Internet,Medium,Caretaker,6,IT Support,0,1,1.0,2026-07-30,5,500
+MGH-0059,Old MGH,2026-07-29,2026-07,Wednesday,2,Furniture,Medium,Online Portal,5,Electrical,0,1,0.0,2026-07-29,4,500
+MGH-0060,Old MGH,2026-07-29,2026-07,Wednesday,4,Wi-Fi/Internet,Medium,Caretaker,8,IT Support,0,1,0.0,2026-07-29,5,500
+MGH-0061,Old MGH,2026-07-29,2026-07,Wednesday,1,Plumbing,High,Caretaker,1,Electrical,0,1,1.0,2026-07-30,5,500
+MGH-0062,Old MGH,2026-07-30,2026-07,Thursday,4,Electrical,Medium,Phone,9,IT Support,0,1,4.0,2026-08-03,5,500
+MGH-0063,Old MGH,2026-07-30,2026-07,Thursday,5,Laundry,Medium,Hostel Office,11,Maintenance,0,1,4.0,2026-08-03,5,500
+MGH-0064,Old MGH,2026-07-31,2026-07,Friday,5,Water Supply,High,Online Portal,5,IT Support,0,1,1.0,2026-08-01,2,500
+MGH-0065,Old MGH,2026-07-31,2026-07,Friday,4,Water Supply,High,Hostel Office,2,Maintenance,0,0,,,1,500
+MGH-0066,Old MGH,2026-07-31,2026-07,Friday,3,Water Supply,Medium,Caretaker,12,Maintenance,0,1,1.0,2026-08-01,4,500
+MGH-0067,Old MGH,2026-07-31,2026-07,Friday,6,Pest Control,Low,Online Portal,23,Electrical,1,1,2.0,2026-08-02,4,500
+MGH-0068,Old MGH,2026-08-01,2026-08,Saturday,6,Plumbing,Low,Phone,24,Electrical,0,1,2.0,2026-08-03,5,500
+MGH-0069,Old MGH,2026-08-01,2026-08,Saturday,2,Cleanliness,Medium,Caretaker,18,Housekeeping,1,1,2.0,2026-08-03,4,500
+MGH-0070,Old MGH,2026-08-01,2026-08,Saturday,3,Wi-Fi/Internet,Medium,Hostel Office,4,Maintenance,0,1,2.0,2026-08-03,3,500
+MGH-0071,Old MGH,2026-08-01,2026-08,Saturday,3,Cleanliness,Low,Online Portal,17,Electrical,1,1,1.0,2026-08-02,5,500
+MGH-0072,Old MGH,2026-08-01,2026-08,Saturday,3,Laundry,Medium,Phone,2,Maintenance,1,1,0.0,2026-08-01,3,500
+MGH-0073,Old MGH,2026-08-01,2026-08,Saturday,2,Wi-Fi/Internet,Medium,Online Portal,17,Hostel Administration,1,1,0.0,2026-08-01,5,500
+MGH-0074,Old MGH,2026-08-01,2026-08,Saturday,6,Pest Control,Medium,Hostel Office,5,Water Works,0,1,6.0,2026-08-07,3,500
+MGH-0075,Old MGH,2026-08-01,2026-08,Saturday,6,Mess/Food,Low,Hostel Office,40,Electrical,0,0,,,1,500
+MGH-0076,Old MGH,2026-08-01,2026-08,Saturday,3,Wi-Fi/Internet,Low,Online Portal,41,Maintenance,0,1,0.0,2026-08-01,4,500
+MGH-0077,Old MGH,2026-08-02,2026-08,Sunday,4,Mess/Food,Medium,Phone,9,Hostel Administration,0,1,2.0,2026-08-04,4,500
+MGH-0078,Old MGH,2026-08-02,2026-08,Sunday,5,Furniture,Medium,Online Portal,9,Water Works,0,1,1.0,2026-08-03,1,500
+MGH-0079,Old MGH,2026-08-02,2026-08,Sunday,6,Mess/Food,High,Hostel Office,1,Hostel Administration,1,1,6.0,2026-08-08,3,500
+MGH-0080,Old MGH,2026-08-02,2026-08,Sunday,2,Cleanliness,Medium,Online Portal,11,Electrical,0,1,3.0,2026-08-05,4,500
+MGH-0081,Old MGH,2026-08-02,2026-08,Sunday,4,Wi-Fi/Internet,Medium,Online Portal,18,Housekeeping,0,1,3.0,2026-08-05,4,500
+MGH-0082,Old MGH,2026-08-02,2026-08,Sunday,1,Wi-Fi/Internet,Low,Hostel Office,26,Maintenance,1,1,1.0,2026-08-03,5,500
+MGH-0083,Old MGH,2026-08-02,2026-08,Sunday,5,Plumbing,Low,Phone,52,Housekeeping,0,1,3.0,2026-08-05,2,500
+MGH-0084,Old MGH,2026-08-02,2026-08,Sunday,6,Cleanliness,Low,Online Portal,16,Maintenance,0,1,3.0,2026-08-05,4,500
+MGH-0085,Old MGH,2026-08-02,2026-08,Sunday,5,Mess/Food,Medium,Online Portal,8,Maintenance,0,0,,,1,500
+MGH-0086,Old MGH,2026-08-02,2026-08,Sunday,5,Water Supply,High,Caretaker,2,IT Support,0,1,4.0,2026-08-06,5,500
+MGH-0087,Old MGH,2026-08-02,2026-08,Sunday,3,Electrical,Medium,Online Portal,37,Hostel Administration,1,1,1.0,2026-08-03,5,500
+MGH-0088,Old MGH,2026-08-02,2026-08,Sunday,1,Cleanliness,Medium,Online Portal,3,IT Support,0,1,1.0,2026-08-03,5,500
+MGH-0089,Old MGH,2026-08-02,2026-08,Sunday,5,Electrical,Medium,Hostel Office,17,Water Works,0,0,,,3,500
+MGH-0090,Old MGH,2026-08-02,2026-08,Sunday,3,Plumbing,Low,Hostel Office,37,Water Works,0,1,2.0,2026-08-04,4,500
+MGH-0091,Old MGH,2026-08-02,2026-08,Sunday,4,Security,Low,Hostel Office,36,Hostel Administration,0,1,1.0,2026-08-03,4,500
+MGH-0092,Old MGH,2026-08-03,2026-08,Monday,1,Wi-Fi/Internet,Low,Caretaker,11,Maintenance,0,1,0.0,2026-08-03,4,500
+MGH-0093,Old MGH,2026-08-03,2026-08,Monday,5,Cleanliness,High,Caretaker,4,Electrical,1,1,8.0,2026-08-11,5,500
+MGH-0094,Old MGH,2026-08-03,2026-08,Monday,6,Furniture,Low,Hostel Office,31,IT Support,0,1,0.0,2026-08-03,4,500
+MGH-0095,Old MGH,2026-08-03,2026-08,Monday,6,Plumbing,Medium,Hostel Office,6,Water Works,0,0,,,1,500
+MGH-0096,Old MGH,2026-08-03,2026-08,Monday,4,Cleanliness,Medium,Online Portal,8,Water Works,0,1,2.0,2026-08-05,5,500
+MGH-0097,Old MGH,2026-08-03,2026-08,Monday,5,Water Supply,Low,Online Portal,13,Water Works,0,1,2.0,2026-08-05,5,500
+MGH-0098,Old MGH,2026-08-03,2026-08,Monday,2,Water Supply,Low,Online Portal,23,Electrical,0,1,1.0,2026-08-04,5,500
+MGH-0099,Old MGH,2026-08-04,2026-08,Tuesday,3,Other,Medium,Phone,11,Housekeeping,0,0,,,1,500
+MGH-0100,Old MGH,2026-08-04,2026-08,Tuesday,1,Water Supply,Medium,Caretaker,29,Maintenance,0,0,,,1,500
+MGH-0101,Old MGH,2026-08-04,2026-08,Tuesday,4,Wi-Fi/Internet,High,Online Portal,7,Electrical,1,0,,,1,500
+MGH-0102,Old MGH,2026-08-04,2026-08,Tuesday,5,Pest Control,Low,Phone,7,Maintenance,0,1,4.0,2026-08-08,4,500
+MGH-0103,Old MGH,2026-08-04,2026-08,Tuesday,3,Mess/Food,Medium,Online Portal,4,Hostel Administration,0,1,2.0,2026-08-06,4,500
+MGH-0104,Old MGH,2026-08-04,2026-08,Tuesday,3,Pest Control,Medium,Online Portal,18,Maintenance,0,1,5.0,2026-08-09,4,500
+MGH-0105,Old MGH,2026-08-04,2026-08,Tuesday,2,Other,Low,Caretaker,21,Housekeeping,0,1,0.0,2026-08-04,5,500
+MGH-0106,Old MGH,2026-08-04,2026-08,Tuesday,1,Pest Control,Low,Hostel Office,72,Hostel Administration,0,1,2.0,2026-08-06,3,500
+MGH-0107,Old MGH,2026-08-05,2026-08,Wednesday,2,Mess/Food,High,Phone,15,Hostel Administration,0,1,1.0,2026-08-06,4,500
+MGH-0108,Old MGH,2026-08-05,2026-08,Wednesday,3,Plumbing,Low,Phone,10,Housekeeping,0,1,2.0,2026-08-07,5,500
+MGH-0109,Old MGH,2026-08-05,2026-08,Wednesday,6,Pest Control,Medium,Caretaker,13,Housekeeping,0,1,1.0,2026-08-06,4,500
+MGH-0110,Old MGH,2026-08-05,2026-08,Wednesday,4,Wi-Fi/Internet,Medium,Online Portal,4,IT Support,0,0,,,1,500
+MGH-0111,Old MGH,2026-08-05,2026-08,Wednesday,5,Furniture,Low,Online Portal,35,Water Works,0,1,0.0,2026-08-05,3,500
+MGH-0112,Old MGH,2026-08-05,2026-08,Wednesday,5,Water Supply,Medium,Caretaker,32,Water Works,0,1,3.0,2026-08-08,3,500
+MGH-0113,Old MGH,2026-08-06,2026-08,Thursday,2,Other,Medium,Caretaker,12,IT Support,0,1,4.0,2026-08-10,5,500
+MGH-0114,Old MGH,2026-08-06,2026-08,Thursday,3,Other,Low,Online Portal,15,Housekeeping,0,0,,,2,500
+MGH-0115,Old MGH,2026-08-06,2026-08,Thursday,2,Cleanliness,Medium,Caretaker,14,Housekeeping,0,1,0.0,2026-08-06,2,500
+MGH-0116,Old MGH,2026-08-06,2026-08,Thursday,1,Pest Control,Low,Hostel Office,40,IT Support,1,0,,,3,500
+MGH-0117,Old MGH,2026-08-06,2026-08,Thursday,6,Pest Control,Low,Online Portal,40,Hostel Administration,0,1,1.0,2026-08-07,4,500
+MGH-0118,Old MGH,2026-08-06,2026-08,Thursday,5,Cleanliness,Medium,Caretaker,8,Maintenance,0,0,,,2,500
+MGH-0119,Old MGH,2026-08-06,2026-08,Thursday,3,Plumbing,High,Online Portal,3,Water Works,0,1,1.0,2026-08-07,4,500
+MGH-0120,Old MGH,2026-08-06,2026-08,Thursday,2,Plumbing,Low,Online Portal,25,Housekeeping,0,1,2.0,2026-08-08,5,500
+MGH-0121,Old MGH,2026-08-06,2026-08,Thursday,5,Pest Control,Low,Caretaker,16,Maintenance,0,1,2.0,2026-08-08,3,500
+MGH-0122,Old MGH,2026-08-06,2026-08,Thursday,6,Wi-Fi/Internet,Medium,Caretaker,24,Maintenance,0,1,5.0,2026-08-11,3,500
+MGH-0123,Old MGH,2026-08-06,2026-08,Thursday,1,Other,Medium,Caretaker,8,Housekeeping,0,1,4.0,2026-08-10,5,500
+MGH-0124,Old MGH,2026-08-07,2026-08,Friday,2,Wi-Fi/Internet,Low,Online Portal,22,Electrical,0,1,2.0,2026-08-09,5,500
+MGH-0125,Old MGH,2026-08-07,2026-08,Friday,3,Other,Low,Caretaker,28,Maintenance,0,1,1.0,2026-08-08,4,500
+MGH-0126,Old MGH,2026-08-07,2026-08,Friday,1,Wi-Fi/Internet,Medium,Hostel Office,3,Electrical,0,1,1.0,2026-08-08,3,500
+MGH-0127,Old MGH,2026-08-07,2026-08,Friday,1,Laundry,Low,Online Portal,13,Hostel Administration,0,1,2.0,2026-08-09,4,500
+MGH-0128,Old MGH,2026-08-07,2026-08,Friday,3,Plumbing,Low,Online Portal,70,Water Works,0,1,1.0,2026-08-08,5,500
+MGH-0129,Old MGH,2026-08-07,2026-08,Friday,2,Furniture,Low,Caretaker,38,Electrical,0,0,,,2,500
+MGH-0130,Old MGH,2026-08-07,2026-08,Friday,2,Laundry,Low,Caretaker,16,Water Works,0,0,,,1,500
+MGH-0131,Old MGH,2026-08-07,2026-08,Friday,5,Security,Medium,Phone,17,Housekeeping,0,1,0.0,2026-08-07,2,500
+MGH-0132,Old MGH,2026-08-08,2026-08,Saturday,5,Laundry,Medium,Online Portal,24,Water Works,0,1,3.0,2026-08-11,4,500
+MGH-0133,Old MGH,2026-08-08,2026-08,Saturday,4,Plumbing,Medium,Online Portal,9,Electrical,0,1,1.0,2026-08-09,5,500
+MGH-0134,Old MGH,2026-08-08,2026-08,Saturday,1,Cleanliness,Medium,Online Portal,19,Maintenance,0,1,1.0,2026-08-09,4,500
+MGH-0135,Old MGH,2026-08-08,2026-08,Saturday,6,Plumbing,High,Online Portal,7,Electrical,0,0,,,2,500
+MGH-0136,Old MGH,2026-08-08,2026-08,Saturday,5,Plumbing,Low,Hostel Office,8,Hostel Administration,0,1,1.0,2026-08-09,5,500
+MGH-0137,Old MGH,2026-08-08,2026-08,Saturday,3,Water Supply,Medium,Online Portal,9,IT Support,0,1,0.0,2026-08-08,3,500
+MGH-0138,Old MGH,2026-08-08,2026-08,Saturday,3,Water Supply,High,Caretaker,12,Maintenance,0,1,1.0,2026-08-09,4,500
+MGH-0139,Old MGH,2026-08-08,2026-08,Saturday,5,Pest Control,Low,Phone,68,Hostel Administration,0,1,1.0,2026-08-09,4,500
+MGH-0140,Old MGH,2026-08-08,2026-08,Saturday,6,Mess/Food,Medium,Caretaker,19,Water Works,0,0,,,2,500
+MGH-0141,Old MGH,2026-08-09,2026-08,Sunday,2,Pest Control,Medium,Online Portal,7,IT Support,0,1,1.0,2026-08-10,5,500
+MGH-0142,Old MGH,2026-08-09,2026-08,Sunday,6,Laundry,Low,Online Portal,2,Water Works,0,1,1.0,2026-08-10,4,500
+MGH-0143,Old MGH,2026-08-09,2026-08,Sunday,2,Plumbing,Medium,Hostel Office,6,Electrical,0,1,2.0,2026-08-11,4,500
+MGH-0144,Old MGH,2026-08-09,2026-08,Sunday,1,Electrical,Medium,Online Portal,3,IT Support,0,0,,,1,500
+MGH-0145,Old MGH,2026-08-09,2026-08,Sunday,4,Water Supply,Low,Online Portal,62,Hostel Administration,0,1,1.0,2026-08-10,5,500
+MGH-0146,Old MGH,2026-08-09,2026-08,Sunday,1,Mess/Food,Medium,Hostel Office,2,Housekeeping,1,0,,,1,500
+MGH-0147,Old MGH,2026-08-09,2026-08,Sunday,4,Plumbing,Low,Hostel Office,8,Maintenance,1,0,,,1,500
+MGH-0148,Old MGH,2026-08-09,2026-08,Sunday,4,Wi-Fi/Internet,Medium,Phone,12,Water Works,0,1,3.0,2026-08-12,4,500
+MGH-0149,Old MGH,2026-08-09,2026-08,Sunday,3,Water Supply,High,Online Portal,4,Water Works,1,0,,,2,500
+MGH-0150,Old MGH,2026-08-09,2026-08,Sunday,5,Plumbing,Medium,Online Portal,28,Water Works,1,1,4.0,2026-08-13,5,500
+MGH-0151,Old MGH,2026-08-09,2026-08,Sunday,5,Cleanliness,Low,Hostel Office,32,IT Support,0,1,1.0,2026-08-10,5,500
+MGH-0152,Old MGH,2026-08-10,2026-08,Monday,2,Mess/Food,Low,Online Portal,19,Maintenance,0,1,0.0,2026-08-10,5,500
+MGH-0153,Old MGH,2026-08-10,2026-08,Monday,1,Water Supply,Medium,Online Portal,24,Maintenance,0,1,2.0,2026-08-12,4,500
+MGH-0154,Old MGH,2026-08-10,2026-08,Monday,4,Electrical,Low,Online Portal,16,Water Works,0,1,2.0,2026-08-12,4,500
+MGH-0155,Old MGH,2026-08-10,2026-08,Monday,2,Mess/Food,High,Online Portal,12,Hostel Administration,0,1,7.0,2026-08-17,5,500
+MGH-0156,Old MGH,2026-08-10,2026-08,Monday,2,Cleanliness,Low,Hostel Office,10,Maintenance,0,1,0.0,2026-08-10,4,500
+MGH-0157,Old MGH,2026-08-10,2026-08,Monday,6,Mess/Food,Low,Caretaker,21,IT Support,0,1,0.0,2026-08-10,5,500
+MGH-0158,Old MGH,2026-08-10,2026-08,Monday,6,Cleanliness,Medium,Hostel Office,1,IT Support,0,1,2.0,2026-08-12,4,500
+MGH-0159,Old MGH,2026-08-10,2026-08,Monday,5,Furniture,Low,Online Portal,40,Housekeeping,0,1,2.0,2026-08-12,3,500
+MGH-0160,Old MGH,2026-08-10,2026-08,Monday,1,Cleanliness,Low,Hostel Office,24,IT Support,0,1,0.0,2026-08-10,4,500
+MGH-0161,Old MGH,2026-08-10,2026-08,Monday,3,Cleanliness,Low,Online Portal,60,Hostel Administration,0,0,,,1,500
+MGH-0162,Old MGH,2026-08-11,2026-08,Tuesday,5,Mess/Food,Medium,Online Portal,9,Water Works,0,0,,,1,500
+MGH-0163,Old MGH,2026-08-11,2026-08,Tuesday,3,Electrical,High,Caretaker,1,Maintenance,0,1,1.0,2026-08-12,3,500
+MGH-0164,Old MGH,2026-08-11,2026-08,Tuesday,2,Plumbing,Low,Online Portal,29,Housekeeping,0,1,0.0,2026-08-11,3,500
+MGH-0165,Old MGH,2026-08-11,2026-08,Tuesday,3,Cleanliness,High,Online Portal,3,Hostel Administration,0,0,,,1,500
+MGH-0166,Old MGH,2026-08-11,2026-08,Tuesday,1,Water Supply,High,Hostel Office,8,Electrical,0,0,,,3,500
+MGH-0167,Old MGH,2026-08-11,2026-08,Tuesday,4,Laundry,Medium,Hostel Office,5,Hostel Administration,0,1,1.0,2026-08-12,4,500
+MGH-0168,Old MGH,2026-08-11,2026-08,Tuesday,3,Other,Low,Online Portal,53,Housekeeping,0,1,2.0,2026-08-13,5,500
+MGH-0169,Old MGH,2026-08-11,2026-08,Tuesday,2,Cleanliness,Low,Online Portal,22,IT Support,0,1,1.0,2026-08-12,4,500
+MGH-0170,Old MGH,2026-08-11,2026-08,Tuesday,1,Cleanliness,Medium,Online Portal,10,Electrical,0,1,2.0,2026-08-13,1,500
+MGH-0171,Old MGH,2026-08-11,2026-08,Tuesday,3,Plumbing,Low,Caretaker,51,Hostel Administration,0,1,1.0,2026-08-12,3,500
+MGH-0172,Old MGH,2026-08-12,2026-08,Wednesday,2,Furniture,Medium,Phone,20,IT Support,1,1,2.0,2026-08-14,5,500
+MGH-0173,Old MGH,2026-08-12,2026-08,Wednesday,4,Other,Medium,Caretaker,6,IT Support,0,0,,,2,500
+MGH-0174,Old MGH,2026-08-12,2026-08,Wednesday,6,Water Supply,Low,Online Portal,40,Housekeeping,1,1,2.0,2026-08-14,5,500
+MGH-0175,Old MGH,2026-08-12,2026-08,Wednesday,5,Furniture,Medium,Caretaker,17,Maintenance,0,1,2.0,2026-08-14,4,500
+MGH-0176,Old MGH,2026-08-12,2026-08,Wednesday,4,Cleanliness,High,Online Portal,4,Water Works,0,1,3.0,2026-08-15,5,500
+MGH-0177,Old MGH,2026-08-13,2026-08,Thursday,2,Mess/Food,Medium,Online Portal,19,Electrical,1,1,1.0,2026-08-14,5,500
+MGH-0178,Old MGH,2026-08-13,2026-08,Thursday,5,Wi-Fi/Internet,Medium,Caretaker,26,Electrical,1,1,5.0,2026-08-18,5,500
+MGH-0179,Old MGH,2026-08-13,2026-08,Thursday,5,Plumbing,Medium,Phone,10,Water Works,0,1,1.0,2026-08-14,1,500
+MGH-0180,Old MGH,2026-08-13,2026-08,Thursday,1,Cleanliness,Medium,Caretaker,10,Electrical,0,1,1.0,2026-08-14,5,500
+MGH-0181,Old MGH,2026-08-13,2026-08,Thursday,5,Plumbing,Medium,Phone,10,Water Works,0,1,1.0,2026-08-14,4,500
+MGH-0182,Old MGH,2026-08-13,2026-08,Thursday,4,Electrical,High,Hostel Office,2,Housekeeping,0,1,4.0,2026-08-17,5,500
+MGH-0183,Old MGH,2026-08-13,2026-08,Thursday,5,Plumbing,Medium,Phone,10,Water Works,0,1,2.0,2026-08-15,4,500
+MGH-0184,Old MGH,2026-08-13,2026-08,Thursday,1,Wi-Fi/Internet,Low,Online Portal,18,Maintenance,0,1,0.0,2026-08-13,4,500
+MGH-0185,Old MGH,2026-08-13,2026-08,Thursday,5,Water Supply,Low,Caretaker,18,Water Works,0,1,1.0,2026-08-14,4,500
+MGH-0186,Old MGH,2026-08-14,2026-08,Friday,4,Cleanliness,Low,Caretaker,17,Electrical,0,1,1.0,2026-08-15,5,500
+MGH-0187,Old MGH,2026-08-14,2026-08,Friday,1,Wi-Fi/Internet,Medium,Hostel Office,4,Hostel Administration,0,1,5.0,2026-08-19,3,500
+MGH-0188,Old MGH,2026-08-14,2026-08,Friday,5,Other,Medium,Hostel Office,22,Housekeeping,0,1,1.0,2026-08-15,4,500
+MGH-0189,Old MGH,2026-08-14,2026-08,Friday,2,Pest Control,Medium,Hostel Office,7,Maintenance,0,0,,,2,500
+MGH-0190,Old MGH,2026-08-14,2026-08,Friday,6,Furniture,Low,Online Portal,55,Housekeeping,1,1,3.0,2026-08-17,5,500
+MGH-0191,Old MGH,2026-08-14,2026-08,Friday,2,Cleanliness,Medium,Hostel Office,5,Maintenance,0,1,1.0,2026-08-15,4,500
+MGH-0192,Old MGH,2026-08-14,2026-08,Friday,1,Mess/Food,High,Phone,13,Electrical,0,0,,,2,500
+MGH-0193,Old MGH,2026-08-14,2026-08,Friday,4,Electrical,Medium,Online Portal,8,Water Works,0,1,2.0,2026-08-16,4,500
+MGH-0194,Old MGH,2026-08-14,2026-08,Friday,6,Cleanliness,Medium,Caretaker,20,IT Support,0,1,1.0,2026-08-15,4,500
+MGH-0195,Old MGH,2026-08-15,2026-08,Saturday,2,Mess/Food,Medium,Hostel Office,12,Water Works,0,0,,,2,500
+MGH-0196,Old MGH,2026-08-15,2026-08,Saturday,1,Wi-Fi/Internet,Medium,Online Portal,3,Hostel Administration,0,0,,,2,500
+MGH-0197,Old MGH,2026-08-15,2026-08,Saturday,1,Pest Control,Low,Hostel Office,7,Housekeeping,1,1,1.0,2026-08-16,5,500
+MGH-0198,Old MGH,2026-08-15,2026-08,Saturday,3,Furniture,Medium,Caretaker,6,IT Support,1,1,2.0,2026-08-17,4,500
+MGH-0199,Old MGH,2026-08-15,2026-08,Saturday,5,Water Supply,High,Hostel Office,3,Maintenance,1,0,,,1,500
+MGH-0200,Old MGH,2026-08-15,2026-08,Saturday,1,Cleanliness,Medium,Hostel Office,10,Electrical,0,1,3.0,2026-08-18,4,500
+MGH-0201,Old MGH,2026-08-15,2026-08,Saturday,1,Electrical,High,Hostel Office,6,Water Works,0,1,3.0,2026-08-18,2,500
+MGH-0202,Old MGH,2026-08-15,2026-08,Saturday,5,Cleanliness,High,Caretaker,4,Maintenance,0,1,2.0,2026-08-17,3,500
+MGH-0203,Old MGH,2026-08-16,2026-08,Sunday,6,Electrical,Medium,Hostel Office,13,Housekeeping,0,1,4.0,2026-08-20,5,500
+MGH-0204,Old MGH,2026-08-16,2026-08,Sunday,2,Mess/Food,Medium,Online Portal,15,Maintenance,0,1,3.0,2026-08-19,4,500
+MGH-0205,Old MGH,2026-08-17,2026-08,Monday,4,Cleanliness,Medium,Phone,9,Hostel Administration,0,1,0.0,2026-08-17,4,500
+MGH-0206,Old MGH,2026-08-17,2026-08,Monday,6,Furniture,High,Phone,7,IT Support,0,1,1.0,2026-08-18,5,500
+MGH-0207,Old MGH,2026-08-17,2026-08,Monday,1,Laundry,Low,Hostel Office,39,IT Support,0,1,1.0,2026-08-18,3,500
+MGH-0208,Old MGH,2026-08-17,2026-08,Monday,3,Pest Control,Low,Hostel Office,30,Water Works,0,0,,,1,500
+MGH-0209,Old MGH,2026-08-17,2026-08,Monday,2,Wi-Fi/Internet,Medium,Online Portal,16,Electrical,0,1,4.0,2026-08-21,3,500
+MGH-0210,Old MGH,2026-08-17,2026-08,Monday,1,Wi-Fi/Internet,Low,Hostel Office,25,Maintenance,0,1,1.0,2026-08-18,3,500
+MGH-0211,Old MGH,2026-08-18,2026-08,Tuesday,3,Other,Medium,Phone,23,Housekeeping,0,1,3.0,2026-08-21,5,500
+MGH-0212,Old MGH,2026-08-18,2026-08,Tuesday,2,Water Supply,Medium,Online Portal,11,Electrical,0,1,3.0,2026-08-21,5,500
+MGH-0213,Old MGH,2026-08-18,2026-08,Tuesday,6,Laundry,High,Online Portal,3,Electrical,0,0,,,2,500
+MGH-0214,Old MGH,2026-08-18,2026-08,Tuesday,4,Mess/Food,Medium,Hostel Office,11,Electrical,0,0,,,1,500
+MGH-0215,Old MGH,2026-08-18,2026-08,Tuesday,2,Pest Control,Low,Online Portal,7,Water Works,0,1,1.0,2026-08-19,4,500
+MGH-0216,Old MGH,2026-08-18,2026-08,Tuesday,2,Electrical,Medium,Hostel Office,3,Electrical,0,1,2.0,2026-08-20,1,500
+MGH-0217,Old MGH,2026-08-18,2026-08,Tuesday,3,Furniture,Low,Phone,39,Maintenance,0,1,2.0,2026-08-20,4,500
+MGH-0218,Old MGH,2026-08-18,2026-08,Tuesday,1,Plumbing,Medium,Hostel Office,28,Hostel Administration,1,1,8.0,2026-08-26,4,500
+MGH-0219,Old MGH,2026-08-18,2026-08,Tuesday,3,Water Supply,Medium,Caretaker,8,Maintenance,0,1,6.0,2026-08-24,2,500
+MGH-0220,Old MGH,2026-08-19,2026-08,Wednesday,3,Other,Medium,Phone,20,Electrical,1,1,2.0,2026-08-21,5,500
+MGH-0221,Old MGH,2026-08-20,2026-08,Thursday,3,Wi-Fi/Internet,Low,Hostel Office,3,Housekeeping,0,1,1.0,2026-08-21,5,500
+MGH-0222,Old MGH,2026-08-20,2026-08,Thursday,1,Wi-Fi/Internet,Low,Hostel Office,30,Maintenance,0,1,3.0,2026-08-23,4,500
+MGH-0223,Old MGH,2026-08-21,2026-08,Friday,4,Plumbing,Medium,Online Portal,11,Hostel Administration,1,1,2.0,2026-08-23,4,500
+MGH-0224,Old MGH,2026-08-21,2026-08,Friday,2,Other,Medium,Hostel Office,31,Housekeeping,0,1,1.0,2026-08-22,4,500
+MGH-0225,Old MGH,2026-08-22,2026-08,Saturday,5,Plumbing,Medium,Hostel Office,10,Water Works,0,1,4.0,2026-08-26,3,500
+MGH-0226,Old MGH,2026-08-22,2026-08,Saturday,1,Plumbing,Low,Caretaker,9,Maintenance,0,1,1.0,2026-08-23,3,500
+MGH-0227,Old MGH,2026-08-22,2026-08,Saturday,4,Electrical,Medium,Online Portal,3,IT Support,0,1,0.0,2026-08-22,4,500
+MGH-0228,Old MGH,2026-08-22,2026-08,Saturday,6,Plumbing,Medium,Hostel Office,11,Maintenance,0,1,1.0,2026-08-23,5,500
+MGH-0229,Old MGH,2026-08-22,2026-08,Saturday,3,Wi-Fi/Internet,Low,Online Portal,25,Electrical,0,1,0.0,2026-08-22,4,500
+MGH-0230,Old MGH,2026-08-22,2026-08,Saturday,4,Wi-Fi/Internet,Low,Hostel Office,18,Housekeeping,0,1,0.0,2026-08-22,4,500
+MGH-0231,Old MGH,2026-08-23,2026-08,Sunday,1,Cleanliness,High,Caretaker,8,Hostel Administration,0,0,,,2,500
+MGH-0232,Old MGH,2026-08-23,2026-08,Sunday,2,Plumbing,Low,Hostel Office,52,Electrical,0,0,,,1,500
+MGH-0233,Old MGH,2026-08-23,2026-08,Sunday,1,Plumbing,Medium,Phone,8,Water Works,0,1,1.0,2026-08-24,2,500
+MGH-0234,Old MGH,2026-08-23,2026-08,Sunday,4,Cleanliness,Low,Caretaker,4,Maintenance,0,1,1.0,2026-08-24,4,500
+MGH-0235,Old MGH,2026-08-23,2026-08,Sunday,1,Plumbing,Medium,Hostel Office,13,Electrical,0,0,,,3,500
+MGH-0236,Old MGH,2026-08-23,2026-08,Sunday,1,Water Supply,Medium,Hostel Office,23,IT Support,1,1,1.0,2026-08-24,5,500
+MGH-0237,Old MGH,2026-08-23,2026-08,Sunday,2,Electrical,High,Online Portal,3,Housekeeping,0,1,1.0,2026-08-24,5,500
+MGH-0238,Old MGH,2026-08-23,2026-08,Sunday,5,Cleanliness,Low,Caretaker,31,IT Support,0,1,1.0,2026-08-24,3,500
+MGH-0239,Old MGH,2026-08-24,2026-08,Monday,5,Cleanliness,Medium,Online Portal,4,Water Works,0,1,5.0,2026-08-29,4,500
+MGH-0240,Old MGH,2026-08-24,2026-08,Monday,6,Wi-Fi/Internet,Medium,Phone,13,Maintenance,0,1,4.0,2026-08-28,4,500
+MGH-0241,Old MGH,2026-08-24,2026-08,Monday,1,Plumbing,Low,Caretaker,32,Water Works,0,1,1.0,2026-08-25,3,500
+MGH-0242,Old MGH,2026-08-24,2026-08,Monday,5,Plumbing,Low,Caretaker,27,Hostel Administration,0,1,4.0,2026-08-28,3,500
+MGH-0243,Old MGH,2026-08-24,2026-08,Monday,6,Mess/Food,Low,Online Portal,72,Water Works,0,1,1.0,2026-08-25,5,500
+MGH-0244,Old MGH,2026-08-24,2026-08,Monday,2,Plumbing,High,Online Portal,11,Electrical,0,1,1.0,2026-08-25,4,500
+MGH-0245,Old MGH,2026-08-24,2026-08,Monday,6,Wi-Fi/Internet,Medium,Phone,18,Housekeeping,0,1,2.0,2026-08-26,4,500
+MGH-0246,Old MGH,2026-08-24,2026-08,Monday,2,Wi-Fi/Internet,Medium,Hostel Office,22,Hostel Administration,0,1,5.0,2026-08-29,3,500
+MGH-0247,Old MGH,2026-08-25,2026-08,Tuesday,2,Cleanliness,Medium,Caretaker,13,Water Works,1,1,5.0,2026-08-30,4,500
+MGH-0248,Old MGH,2026-08-25,2026-08,Tuesday,1,Wi-Fi/Internet,Medium,Hostel Office,10,Hostel Administration,1,1,1.0,2026-08-26,2,500
+MGH-0249,Old MGH,2026-08-25,2026-08,Tuesday,3,Pest Control,Medium,Hostel Office,8,Hostel Administration,1,1,1.0,2026-08-26,3,500
+MGH-0250,Old MGH,2026-08-25,2026-08,Tuesday,1,Laundry,Medium,Caretaker,4,Housekeeping,0,0,,,2,500
+MGH-0251,Old MGH,2026-08-25,2026-08,Tuesday,2,Electrical,Medium,Online Portal,28,Maintenance,1,1,3.0,2026-08-28,4,500
+MGH-0252,Old MGH,2026-08-25,2026-08,Tuesday,1,Cleanliness,Low,Hostel Office,74,Electrical,0,1,2.0,2026-08-27,5,500
+MGH-0253,Old MGH,2026-08-25,2026-08,Tuesday,2,Electrical,High,Hostel Office,5,Electrical,0,1,6.0,2026-08-31,4,500
+MGH-0254,Old MGH,2026-08-25,2026-08,Tuesday,6,Wi-Fi/Internet,Medium,Online Portal,11,Hostel Administration,0,0,,,1,500
+MGH-0255,Old MGH,2026-08-26,2026-08,Wednesday,2,Water Supply,Medium,Caretaker,16,Electrical,1,0,,,1,500
+MGH-0256,Old MGH,2026-08-26,2026-08,Wednesday,1,Electrical,Medium,Hostel Office,10,Housekeeping,0,0,,,2,500
+MGH-0257,Old MGH,2026-08-26,2026-08,Wednesday,5,Cleanliness,Low,Hostel Office,9,Hostel Administration,0,1,2.0,2026-08-28,3,500
+MGH-0258,Old MGH,2026-08-26,2026-08,Wednesday,5,Security,High,Online Portal,1,Maintenance,0,1,5.0,2026-08-31,3,500
+MGH-0259,Old MGH,2026-08-27,2026-08,Thursday,5,Plumbing,High,Caretaker,15,IT Support,0,1,1.0,2026-08-28,4,500
+MGH-0260,Old MGH,2026-08-27,2026-08,Thursday,6,Wi-Fi/Internet,High,Hostel Office,1,IT Support,0,1,5.0,2026-09-01,3,500
+MGH-0261,Old MGH,2026-08-27,2026-08,Thursday,6,Water Supply,Medium,Caretaker,14,Hostel Administration,0,1,4.0,2026-08-31,4,500
+MGH-0262,Old MGH,2026-08-28,2026-08,Friday,1,Electrical,Low,Caretaker,5,Housekeeping,0,1,2.0,2026-08-30,4,500
+MGH-0263,Old MGH,2026-08-28,2026-08,Friday,5,Plumbing,Low,Online Portal,20,IT Support,0,1,1.0,2026-08-29,3,500
+MGH-0264,Old MGH,2026-08-28,2026-08,Friday,6,Plumbing,Low,Caretaker,16,Hostel Administration,0,0,,,2,500
+MGH-0265,Old MGH,2026-08-28,2026-08,Friday,1,Mess/Food,Low,Phone,6,Hostel Administration,0,1,1.0,2026-08-29,4,500
+MGH-0266,Old MGH,2026-08-28,2026-08,Friday,4,Plumbing,Low,Online Portal,33,Water Works,1,1,1.0,2026-08-29,4,500
+MGH-0267,Old MGH,2026-08-28,2026-08,Friday,4,Electrical,High,Online Portal,2,Water Works,0,1,9.0,2026-09-06,1,500
+MGH-0268,Old MGH,2026-08-28,2026-08,Friday,5,Plumbing,Low,Caretaker,5,Hostel Administration,0,0,,,2,500
+MGH-0269,Old MGH,2026-08-29,2026-08,Saturday,2,Plumbing,Low,Caretaker,36,Hostel Administration,0,0,,,1,500
+MGH-0270,Old MGH,2026-08-29,2026-08,Saturday,3,Water Supply,High,Phone,3,Water Works,0,1,4.0,2026-09-02,4,500
+MGH-0271,Old MGH,2026-08-29,2026-08,Saturday,6,Electrical,Medium,Caretaker,6,Electrical,1,0,,,1,500
+MGH-0272,Old MGH,2026-08-29,2026-08,Saturday,2,Furniture,Medium,Online Portal,19,IT Support,0,0,,,3,500
+MGH-0273,Old MGH,2026-08-29,2026-08,Saturday,5,Furniture,Medium,Caretaker,4,Electrical,1,0,,,1,500
+MGH-0274,Old MGH,2026-08-29,2026-08,Saturday,6,Laundry,Medium,Caretaker,2,IT Support,1,0,,,3,500
+MGH-0275,Old MGH,2026-08-29,2026-08,Saturday,1,Plumbing,Medium,Hostel Office,25,Housekeeping,0,1,3.0,2026-09-01,5,500
+MGH-0276,Old MGH,2026-08-30,2026-08,Sunday,4,Mess/Food,Medium,Hostel Office,33,Hostel Administration,0,1,5.0,2026-09-04,4,500
+MGH-0277,Old MGH,2026-08-30,2026-08,Sunday,5,Furniture,Medium,Online Portal,10,IT Support,0,1,0.0,2026-08-30,4,500
+MGH-0278,Old MGH,2026-08-30,2026-08,Sunday,4,Electrical,Medium,Caretaker,10,Hostel Administration,0,1,4.0,2026-09-03,4,500
+MGH-0279,Old MGH,2026-08-30,2026-08,Sunday,1,Pest Control,Low,Online Portal,39,Water Works,0,1,0.0,2026-08-30,5,500
+MGH-0280,Old MGH,2026-08-30,2026-08,Sunday,2,Mess/Food,Medium,Phone,23,Hostel Administration,0,1,1.0,2026-08-31,4,500
+MGH-0281,Old MGH,2026-08-30,2026-08,Sunday,3,Electrical,Low,Hostel Office,9,Electrical,0,0,,,2,500
+MGH-0282,Old MGH,2026-08-30,2026-08,Sunday,2,Mess/Food,Medium,Online Portal,9,Water Works,0,1,1.0,2026-08-31,2,500
+MGH-0283,Old MGH,2026-08-30,2026-08,Sunday,1,Wi-Fi/Internet,Low,Online Portal,26,Electrical,0,0,,,2,500
+MGH-0284,Old MGH,2026-08-31,2026-08,Monday,3,Furniture,Low,Hostel Office,37,IT Support,0,1,0.0,2026-08-31,3,500
+MGH-0285,Old MGH,2026-08-31,2026-08,Monday,3,Other,Low,Caretaker,35,Housekeeping,0,1,2.0,2026-09-02,2,500
+MGH-0286,Old MGH,2026-08-31,2026-08,Monday,6,Cleanliness,Medium,Hostel Office,15,Electrical,0,1,1.0,2026-09-01,3,500
+MGH-0287,Old MGH,2026-08-31,2026-08,Monday,2,Laundry,Low,Caretaker,46,Hostel Administration,1,1,1.0,2026-09-01,4,500
+MGH-0288,Old MGH,2026-08-31,2026-08,Monday,5,Cleanliness,Medium,Hostel Office,10,Hostel Administration,0,1,2.0,2026-09-02,5,500
+MGH-0289,Old MGH,2026-08-31,2026-08,Monday,2,Laundry,Medium,Caretaker,29,IT Support,0,1,2.0,2026-09-02,5,500
+MGH-0290,Old MGH,2026-08-31,2026-08,Monday,2,Furniture,Low,Online Portal,14,Maintenance,1,1,1.0,2026-09-01,3,500
+MGH-0291,Old MGH,2026-08-31,2026-08,Monday,6,Electrical,Medium,Hostel Office,18,Electrical,1,1,2.0,2026-09-02,4,500
+MGH-0292,Old MGH,2026-09-01,2026-09,Tuesday,3,Wi-Fi/Internet,Low,Hostel Office,15,Electrical,0,1,0.0,2026-09-01,5,500
+MGH-0293,Old MGH,2026-09-01,2026-09,Tuesday,1,Cleanliness,Low,Hostel Office,20,Hostel Administration,0,1,1.0,2026-09-02,4,500
+MGH-0294,Old MGH,2026-09-01,2026-09,Tuesday,2,Plumbing,Medium,Online Portal,11,Housekeeping,0,1,2.0,2026-09-03,3,500
+MGH-0295,Old MGH,2026-09-01,2026-09,Tuesday,5,Plumbing,High,Caretaker,3,Maintenance,0,0,,,1,500
+MGH-0296,Old MGH,2026-09-01,2026-09,Tuesday,1,Cleanliness,Low,Online Portal,47,IT Support,0,1,1.0,2026-09-02,4,500
+MGH-0297,Old MGH,2026-09-01,2026-09,Tuesday,2,Plumbing,Medium,Online Portal,8,Hostel Administration,0,0,,,3,500
+MGH-0298,Old MGH,2026-09-01,2026-09,Tuesday,4,Electrical,Medium,Online Portal,11,IT Support,0,1,2.0,2026-09-03,4,500
+MGH-0299,Old MGH,2026-09-02,2026-09,Wednesday,5,Pest Control,Medium,Online Portal,16,Housekeeping,0,1,3.0,2026-09-05,1,500
+MGH-0300,Old MGH,2026-09-02,2026-09,Wednesday,1,Water Supply,Medium,Phone,47,Electrical,0,1,1.0,2026-09-03,5,500
+MGH-0301,Old MGH,2026-09-02,2026-09,Wednesday,3,Pest Control,Medium,Online Portal,17,Hostel Administration,0,1,4.0,2026-09-06,3,500
+MGH-0302,Old MGH,2026-09-02,2026-09,Wednesday,2,Cleanliness,Medium,Phone,11,Maintenance,0,1,5.0,2026-09-07,5,500
+MGH-0303,Old MGH,2026-09-02,2026-09,Wednesday,6,Mess/Food,Low,Caretaker,3,Hostel Administration,0,1,1.0,2026-09-03,4,500
+MGH-0304,Old MGH,2026-09-02,2026-09,Wednesday,2,Furniture,Medium,Online Portal,10,Electrical,0,1,1.0,2026-09-03,3,500
+MGH-0305,Old MGH,2026-09-02,2026-09,Wednesday,4,Plumbing,Medium,Hostel Office,6,Maintenance,0,1,1.0,2026-09-03,4,500
+MGH-0306,Old MGH,2026-09-02,2026-09,Wednesday,2,Plumbing,Medium,Hostel Office,8,Housekeeping,0,1,1.0,2026-09-03,3,500
+MGH-0307,Old MGH,2026-09-02,2026-09,Wednesday,6,Water Supply,Low,Online Portal,15,Maintenance,0,0,,,1,500
+MGH-0308,Old MGH,2026-09-03,2026-09,Thursday,2,Electrical,Medium,Online Portal,16,Maintenance,0,1,1.0,2026-09-04,4,500
+MGH-0309,Old MGH,2026-09-03,2026-09,Thursday,3,Wi-Fi/Internet,Low,Caretaker,19,Electrical,1,1,1.0,2026-09-04,5,500
+MGH-0310,Old MGH,2026-09-03,2026-09,Thursday,4,Other,Low,Online Portal,10,Water Works,0,1,2.0,2026-09-05,5,500
+MGH-0311,Old MGH,2026-09-03,2026-09,Thursday,6,Plumbing,Low,Online Portal,40,Water Works,0,1,0.0,2026-09-03,4,500
+MGH-0312,Old MGH,2026-09-03,2026-09,Thursday,4,Plumbing,Medium,Caretaker,4,Electrical,0,1,2.0,2026-09-05,2,500
+MGH-0313,Old MGH,2026-09-04,2026-09,Friday,2,Other,Medium,Hostel Office,11,IT Support,0,1,1.0,2026-09-05,4,500
+MGH-0314,Old MGH,2026-09-04,2026-09,Friday,5,Furniture,Low,Caretaker,19,Housekeeping,0,1,1.0,2026-09-05,4,500
+MGH-0315,Old MGH,2026-09-04,2026-09,Friday,5,Plumbing,Medium,Hostel Office,14,Housekeeping,0,1,5.0,2026-09-09,3,500
+MGH-0316,Old MGH,2026-09-04,2026-09,Friday,1,Mess/Food,Medium,Online Portal,23,Housekeeping,1,1,2.0,2026-09-06,5,500
+MGH-0317,Old MGH,2026-09-04,2026-09,Friday,2,Mess/Food,Medium,Caretaker,51,Hostel Administration,0,1,1.0,2026-09-05,5,500
+MGH-0318,Old MGH,2026-09-04,2026-09,Friday,2,Wi-Fi/Internet,Medium,Caretaker,11,IT Support,0,0,,,1,500
+MGH-0319,Old MGH,2026-09-04,2026-09,Friday,5,Water Supply,Medium,Caretaker,6,IT Support,0,1,2.0,2026-09-06,5,500
+MGH-0320,Old MGH,2026-09-04,2026-09,Friday,6,Cleanliness,Medium,Online Portal,6,Hostel Administration,0,1,2.0,2026-09-06,4,500
+MGH-0321,Old MGH,2026-09-04,2026-09,Friday,1,Plumbing,High,Caretaker,2,IT Support,0,1,4.0,2026-09-08,3,500
+MGH-0322,Old MGH,2026-09-04,2026-09,Friday,5,Furniture,Medium,Online Portal,14,Maintenance,0,1,4.0,2026-09-08,4,500
+MGH-0323,Old MGH,2026-09-04,2026-09,Friday,6,Cleanliness,Medium,Online Portal,1,Electrical,0,0,,,1,500
+MGH-0324,Old MGH,2026-09-05,2026-09,Saturday,3,Water Supply,Medium,Hostel Office,3,Housekeeping,0,1,1.0,2026-09-06,2,500
+MGH-0325,Old MGH,2026-09-05,2026-09,Saturday,1,Laundry,Medium,Hostel Office,14,Maintenance,1,1,5.0,2026-09-10,5,500
+MGH-0326,Old MGH,2026-09-05,2026-09,Saturday,1,Plumbing,Low,Online Portal,41,Water Works,0,1,1.0,2026-09-06,4,500
+MGH-0327,Old MGH,2026-09-05,2026-09,Saturday,5,Furniture,Medium,Hostel Office,21,Housekeeping,1,1,2.0,2026-09-07,3,500
+MGH-0328,Old MGH,2026-09-05,2026-09,Saturday,4,Electrical,Medium,Phone,12,Maintenance,0,0,,,2,500
+MGH-0329,Old MGH,2026-09-05,2026-09,Saturday,4,Mess/Food,High,Caretaker,8,Housekeeping,1,1,2.0,2026-09-07,5,500
+MGH-0330,Old MGH,2026-09-06,2026-09,Sunday,3,Electrical,Medium,Caretaker,23,Water Works,0,1,5.0,2026-09-11,4,500
+MGH-0331,Old MGH,2026-09-06,2026-09,Sunday,5,Furniture,Medium,Hostel Office,8,Hostel Administration,0,0,,,3,500
+MGH-0332,Old MGH,2026-09-06,2026-09,Sunday,6,Furniture,High,Caretaker,9,Hostel Administration,0,0,,,3,500
+MGH-0333,Old MGH,2026-09-06,2026-09,Sunday,3,Cleanliness,Medium,Hostel Office,2,Hostel Administration,0,1,4.0,2026-09-10,4,500
+MGH-0334,Old MGH,2026-09-06,2026-09,Sunday,2,Water Supply,Low,Online Portal,7,IT Support,0,1,1.0,2026-09-07,4,500
+MGH-0335,Old MGH,2026-09-07,2026-09,Monday,3,Pest Control,Low,Caretaker,17,Hostel Administration,0,1,0.0,2026-09-07,4,500
+MGH-0336,Old MGH,2026-09-07,2026-09,Monday,5,Furniture,Low,Hostel Office,4,Hostel Administration,0,1,1.0,2026-09-08,5,500
+MGH-0337,Old MGH,2026-09-07,2026-09,Monday,2,Pest Control,Low,Hostel Office,32,IT Support,0,1,0.0,2026-09-07,4,500
+MGH-0338,Old MGH,2026-09-07,2026-09,Monday,1,Other,Medium,Hostel Office,7,Housekeeping,0,1,1.0,2026-09-08,2,500
+MGH-0339,Old MGH,2026-09-07,2026-09,Monday,2,Wi-Fi/Internet,Medium,Online Portal,10,Hostel Administration,0,0,,,1,500
+MGH-0340,Old MGH,2026-09-07,2026-09,Monday,5,Wi-Fi/Internet,Medium,Caretaker,10,Housekeeping,1,1,0.0,2026-09-07,4,500
+MGH-0341,Old MGH,2026-09-08,2026-09,Tuesday,4,Plumbing,Low,Hostel Office,16,Maintenance,0,1,0.0,2026-09-08,5,500
+MGH-0342,Old MGH,2026-09-08,2026-09,Tuesday,2,Laundry,Medium,Hostel Office,6,Maintenance,0,1,6.0,2026-09-14,5,500
+MGH-0343,Old MGH,2026-09-08,2026-09,Tuesday,5,Wi-Fi/Internet,Low,Online Portal,31,IT Support,0,0,,,2,500
+MGH-0344,Old MGH,2026-09-09,2026-09,Wednesday,4,Cleanliness,High,Hostel Office,3,Maintenance,1,1,1.0,2026-09-10,3,500
+MGH-0345,Old MGH,2026-09-09,2026-09,Wednesday,6,Plumbing,Low,Phone,20,Maintenance,0,1,1.0,2026-09-10,1,500
+MGH-0346,Old MGH,2026-09-10,2026-09,Thursday,5,Mess/Food,Medium,Caretaker,14,Electrical,0,1,3.0,2026-09-13,5,500
+MGH-0347,Old MGH,2026-09-10,2026-09,Thursday,1,Cleanliness,Low,Caretaker,47,IT Support,1,1,2.0,2026-09-12,4,500
+MGH-0348,Old MGH,2026-09-11,2026-09,Friday,6,Water Supply,Medium,Caretaker,22,Housekeeping,0,0,,,2,500
+MGH-0349,Old MGH,2026-09-11,2026-09,Friday,5,Plumbing,Low,Online Portal,15,IT Support,1,1,1.0,2026-09-12,3,500
+MGH-0350,Old MGH,2026-09-11,2026-09,Friday,2,Other,Medium,Caretaker,5,IT Support,0,1,2.0,2026-09-13,4,500
+MGH-0351,Old MGH,2026-09-11,2026-09,Friday,4,Electrical,Medium,Hostel Office,27,Hostel Administration,0,0,,,3,500
+MGH-0352,Old MGH,2026-09-11,2026-09,Friday,2,Electrical,High,Hostel Office,3,Electrical,0,0,,,1,500
+MGH-0353,Old MGH,2026-09-11,2026-09,Friday,5,Mess/Food,Medium,Phone,15,Housekeeping,1,1,2.0,2026-09-13,2,500
+MGH-0354,Old MGH,2026-09-11,2026-09,Friday,6,Mess/Food,Medium,Hostel Office,2,IT Support,1,1,1.0,2026-09-12,4,500
+MGH-0355,Old MGH,2026-09-11,2026-09,Friday,1,Electrical,High,Caretaker,1,Electrical,0,0,,,2,500
+MGH-0356,Old MGH,2026-09-11,2026-09,Friday,3,Wi-Fi/Internet,High,Phone,5,Electrical,0,0,,,3,500
+MGH-0357,Old MGH,2026-09-11,2026-09,Friday,6,Pest Control,Low,Caretaker,18,Maintenance,0,1,1.0,2026-09-12,5,500
+MGH-0358,Old MGH,2026-09-12,2026-09,Saturday,2,Mess/Food,Low,Online Portal,36,Electrical,0,1,1.0,2026-09-13,5,500
+MGH-0359,Old MGH,2026-09-12,2026-09,Saturday,3,Cleanliness,Low,Online Portal,12,Electrical,0,1,1.0,2026-09-13,1,500
+MGH-0360,Old MGH,2026-09-12,2026-09,Saturday,2,Wi-Fi/Internet,Low,Phone,27,Electrical,0,0,,,2,500
+MGH-0361,Old MGH,2026-09-12,2026-09,Saturday,1,Pest Control,Medium,Hostel Office,17,Electrical,0,1,4.0,2026-09-16,5,500
+MGH-0362,Old MGH,2026-09-12,2026-09,Saturday,4,Pest Control,High,Online Portal,2,Water Works,0,1,2.0,2026-09-14,4,500
+MGH-0363,Old MGH,2026-09-12,2026-09,Saturday,3,Pest Control,High,Phone,3,Water Works,1,1,1.0,2026-09-13,5,500
+MGH-0364,Old MGH,2026-09-12,2026-09,Saturday,2,Furniture,Medium,Caretaker,4,IT Support,0,0,,,2,500
+MGH-0365,Old MGH,2026-09-13,2026-09,Sunday,2,Plumbing,Medium,Phone,19,Maintenance,0,0,,,1,500
+MGH-0366,Old MGH,2026-09-13,2026-09,Sunday,6,Mess/Food,Medium,Hostel Office,16,Water Works,0,0,,,2,500
+MGH-0367,Old MGH,2026-09-13,2026-09,Sunday,5,Mess/Food,High,Online Portal,7,Maintenance,0,1,1.0,2026-09-14,4,500
+MGH-0368,Old MGH,2026-09-13,2026-09,Sunday,1,Laundry,Low,Online Portal,18,Maintenance,0,1,1.0,2026-09-14,2,500
+MGH-0369,Old MGH,2026-09-13,2026-09,Sunday,4,Plumbing,Medium,Hostel Office,16,IT Support,0,0,,,1,500
+MGH-0370,Old MGH,2026-09-14,2026-09,Monday,4,Electrical,High,Online Portal,4,Housekeeping,0,1,3.0,2026-09-17,5,500
+MGH-0371,Old MGH,2026-09-14,2026-09,Monday,3,Pest Control,Low,Online Portal,59,Electrical,0,1,2.0,2026-09-16,3,500
+MGH-0372,Old MGH,2026-09-14,2026-09,Monday,1,Plumbing,Medium,Hostel Office,11,Hostel Administration,1,0,,,1,500
+MGH-0373,Old MGH,2026-09-14,2026-09,Monday,4,Other,High,Online Portal,9,Maintenance,0,1,4.0,2026-09-18,4,500
+MGH-0374,Old MGH,2026-09-15,2026-09,Tuesday,3,Cleanliness,High,Hostel Office,4,Maintenance,0,1,2.0,2026-09-17,5,500
+MGH-0375,Old MGH,2026-09-15,2026-09,Tuesday,5,Water Supply,High,Online Portal,11,IT Support,0,0,,,2,500
+MGH-0376,Old MGH,2026-09-16,2026-09,Wednesday,6,Mess/Food,Medium,Hostel Office,5,Housekeeping,0,1,2.0,2026-09-18,5,500
+MGH-0377,Old MGH,2026-09-16,2026-09,Wednesday,2,Cleanliness,Low,Phone,29,Water Works,0,1,1.0,2026-09-17,5,500
+MGH-0378,Old MGH,2026-09-17,2026-09,Thursday,6,Cleanliness,Low,Hostel Office,13,Maintenance,0,1,0.0,2026-09-17,4,500
+MGH-0379,Old MGH,2026-09-17,2026-09,Thursday,4,Furniture,Medium,Caretaker,13,Housekeeping,1,1,1.0,2026-09-18,3,500
+MGH-0380,Old MGH,2026-09-17,2026-09,Thursday,4,Furniture,Medium,Hostel Office,7,Maintenance,0,0,,,2,500
+MGH-0381,Old MGH,2026-09-17,2026-09,Thursday,2,Cleanliness,Medium,Online Portal,11,Maintenance,0,1,1.0,2026-09-18,3,500
+MGH-0382,Old MGH,2026-09-17,2026-09,Thursday,1,Furniture,Medium,Online Portal,8,Housekeeping,0,1,2.0,2026-09-19,5,500
+MGH-0383,Old MGH,2026-09-18,2026-09,Friday,3,Security,Medium,Hostel Office,17,Water Works,0,0,,,2,500
+MGH-0384,Old MGH,2026-09-18,2026-09,Friday,4,Wi-Fi/Internet,Medium,Online Portal,15,Maintenance,0,1,2.0,2026-09-20,4,500
+MGH-0385,Old MGH,2026-09-18,2026-09,Friday,4,Electrical,Medium,Caretaker,6,Hostel Administration,0,1,3.0,2026-09-21,4,500
+MGH-0386,Old MGH,2026-09-18,2026-09,Friday,6,Cleanliness,Low,Caretaker,12,IT Support,0,1,1.0,2026-09-19,4,500
+MGH-0387,Old MGH,2026-09-18,2026-09,Friday,5,Cleanliness,Low,Online Portal,10,Housekeeping,0,1,1.0,2026-09-19,5,500
+MGH-0388,Old MGH,2026-09-18,2026-09,Friday,1,Plumbing,Low,Hostel Office,8,Hostel Administration,0,1,3.0,2026-09-21,3,500
+MGH-0389,Old MGH,2026-09-18,2026-09,Friday,4,Electrical,High,Phone,7,Electrical,0,1,2.0,2026-09-20,5,500
+MGH-0390,Old MGH,2026-09-18,2026-09,Friday,5,Water Supply,Medium,Online Portal,5,Electrical,0,0,,,1,500
+MGH-0391,Old MGH,2026-09-19,2026-09,Saturday,1,Cleanliness,Low,Hostel Office,27,Water Works,1,1,0.0,2026-09-19,5,500
+MGH-0392,Old MGH,2026-09-19,2026-09,Saturday,2,Other,Medium,Caretaker,7,Maintenance,0,1,2.0,2026-09-21,5,500
+MGH-0393,Old MGH,2026-09-19,2026-09,Saturday,5,Electrical,Medium,Online Portal,21,Hostel Administration,0,0,,,1,500
+MGH-0394,Old MGH,2026-09-19,2026-09,Saturday,1,Plumbing,Low,Phone,69,Water Works,1,1,5.0,2026-09-24,2,500
+MGH-0395,Old MGH,2026-09-19,2026-09,Saturday,1,Pest Control,Low,Online Portal,1,Hostel Administration,0,1,0.0,2026-09-19,5,500
+MGH-0396,Old MGH,2026-09-19,2026-09,Saturday,3,Mess/Food,Low,Online Portal,11,Housekeeping,0,1,1.0,2026-09-20,5,500
+MGH-0397,Old MGH,2026-09-19,2026-09,Saturday,3,Cleanliness,Medium,Hostel Office,7,IT Support,0,1,1.0,2026-09-20,4,500
+MGH-0398,Old MGH,2026-09-19,2026-09,Saturday,3,Electrical,Medium,Phone,9,Hostel Administration,0,1,2.0,2026-09-21,4,500
+MGH-0399,Old MGH,2026-09-19,2026-09,Saturday,5,Electrical,Low,Hostel Office,17,Maintenance,0,1,2.0,2026-09-21,5,500
+MGH-0400,Old MGH,2026-09-19,2026-09,Saturday,6,Wi-Fi/Internet,Low,Caretaker,7,Electrical,0,1,3.0,2026-09-22,3,500
+MGH-0401,Old MGH,2026-09-20,2026-09,Sunday,1,Wi-Fi/Internet,Medium,Caretaker,35,Housekeeping,0,0,,,2,500
+MGH-0402,Old MGH,2026-09-20,2026-09,Sunday,4,Electrical,Low,Phone,18,IT Support,0,1,0.0,2026-09-20,4,500
+MGH-0403,Old MGH,2026-09-20,2026-09,Sunday,1,Plumbing,Medium,Hostel Office,15,Water Works,0,1,2.0,2026-09-22,3,500
+MGH-0404,Old MGH,2026-09-21,2026-09,Monday,2,Wi-Fi/Internet,Low,Hostel Office,30,Hostel Administration,1,1,1.0,2026-09-22,5,500
+MGH-0405,Old MGH,2026-09-21,2026-09,Monday,1,Other,Medium,Online Portal,3,Housekeeping,0,1,1.0,2026-09-22,4,500
+MGH-0406,Old MGH,2026-09-21,2026-09,Monday,4,Water Supply,Medium,Online Portal,8,Electrical,0,0,,,3,500
+MGH-0407,Old MGH,2026-09-21,2026-09,Monday,5,Wi-Fi/Internet,Medium,Caretaker,18,Electrical,0,1,0.0,2026-09-21,4,500
+MGH-0408,Old MGH,2026-09-21,2026-09,Monday,5,Plumbing,Low,Online Portal,53,Water Works,0,1,3.0,2026-09-24,4,500
+MGH-0409,Old MGH,2026-09-21,2026-09,Monday,3,Electrical,High,Caretaker,3,Housekeeping,0,1,1.0,2026-09-22,4,500
+MGH-0410,Old MGH,2026-09-21,2026-09,Monday,2,Cleanliness,Medium,Hostel Office,3,IT Support,0,0,,,1,500
+MGH-0411,Old MGH,2026-09-21,2026-09,Monday,4,Pest Control,Low,Online Portal,13,IT Support,0,1,3.0,2026-09-24,5,500
+MGH-0412,Old MGH,2026-09-21,2026-09,Monday,4,Mess/Food,Low,Hostel Office,16,Water Works,1,1,0.0,2026-09-21,4,500
+MGH-0413,Old MGH,2026-09-21,2026-09,Monday,4,Mess/Food,High,Phone,3,Electrical,0,1,4.0,2026-09-25,5,500
+MGH-0414,Old MGH,2026-09-21,2026-09,Monday,4,Other,Medium,Hostel Office,5,Electrical,1,1,4.0,2026-09-25,4,500
+MGH-0415,Old MGH,2026-09-21,2026-09,Monday,5,Other,Low,Hostel Office,6,Water Works,0,1,3.0,2026-09-24,3,500
+MGH-0416,Old MGH,2026-09-21,2026-09,Monday,4,Other,Low,Caretaker,8,Housekeeping,0,1,1.0,2026-09-22,3,500
+MGH-0417,Old MGH,2026-09-22,2026-09,Tuesday,1,Plumbing,Medium,Online Portal,7,Water Works,1,1,3.0,2026-09-25,5,500
+MGH-0418,Old MGH,2026-09-22,2026-09,Tuesday,4,Plumbing,Medium,Hostel Office,18,Maintenance,1,0,,,1,500
+MGH-0419,Old MGH,2026-09-22,2026-09,Tuesday,5,Cleanliness,Medium,Hostel Office,22,Electrical,0,1,2.0,2026-09-24,4,500
+MGH-0420,Old MGH,2026-09-22,2026-09,Tuesday,1,Furniture,High,Online Portal,5,Hostel Administration,0,1,1.0,2026-09-23,4,500
+MGH-0421,Old MGH,2026-09-22,2026-09,Tuesday,2,Plumbing,Medium,Online Portal,4,Hostel Administration,1,1,5.0,2026-09-27,4,500
+MGH-0422,Old MGH,2026-09-22,2026-09,Tuesday,4,Laundry,Low,Hostel Office,14,Maintenance,0,1,2.0,2026-09-24,4,500
+MGH-0423,Old MGH,2026-09-22,2026-09,Tuesday,1,Furniture,Medium,Online Portal,1,Water Works,0,0,,,2,500
+MGH-0424,Old MGH,2026-09-23,2026-09,Wednesday,6,Furniture,Low,Hostel Office,54,Maintenance,0,1,0.0,2026-09-23,5,500
+MGH-0425,Old MGH,2026-09-23,2026-09,Wednesday,1,Electrical,Medium,Online Portal,6,Maintenance,0,0,,,1,500
+MGH-0426,Old MGH,2026-09-23,2026-09,Wednesday,5,Electrical,Low,Online Portal,28,Hostel Administration,0,1,1.0,2026-09-24,4,500
+MGH-0427,Old MGH,2026-09-23,2026-09,Wednesday,5,Electrical,Medium,Hostel Office,21,Maintenance,0,0,,,1,500
+MGH-0428,Old MGH,2026-09-23,2026-09,Wednesday,2,Mess/Food,Medium,Hostel Office,32,Electrical,0,0,,,2,500
+MGH-0429,Old MGH,2026-09-23,2026-09,Wednesday,2,Furniture,Low,Hostel Office,38,Maintenance,0,0,,,2,500
+MGH-0430,Old MGH,2026-09-23,2026-09,Wednesday,2,Pest Control,Medium,Hostel Office,8,IT Support,0,1,1.0,2026-09-24,4,500
+MGH-0431,Old MGH,2026-09-23,2026-09,Wednesday,2,Cleanliness,Medium,Online Portal,15,Maintenance,0,1,4.0,2026-09-27,5,500
+MGH-0432,Old MGH,2026-09-23,2026-09,Wednesday,4,Cleanliness,Medium,Caretaker,31,Electrical,0,1,1.0,2026-09-24,4,500
+MGH-0433,Old MGH,2026-09-23,2026-09,Wednesday,4,Cleanliness,Medium,Caretaker,6,Electrical,0,1,2.0,2026-09-25,3,500
+MGH-0434,Old MGH,2026-09-23,2026-09,Wednesday,3,Pest Control,Medium,Online Portal,3,IT Support,0,1,1.0,2026-09-24,4,500
+MGH-0435,Old MGH,2026-09-24,2026-09,Thursday,4,Pest Control,Medium,Online Portal,5,Housekeeping,1,1,2.0,2026-09-26,2,500
+MGH-0436,Old MGH,2026-09-24,2026-09,Thursday,1,Electrical,Low,Online Portal,29,Electrical,0,1,1.0,2026-09-25,5,500
+MGH-0437,Old MGH,2026-09-24,2026-09,Thursday,2,Security,Medium,Caretaker,8,Housekeeping,0,0,,,2,500
+MGH-0438,Old MGH,2026-09-24,2026-09,Thursday,6,Plumbing,Medium,Hostel Office,10,Housekeeping,0,1,4.0,2026-09-28,5,500
+MGH-0439,Old MGH,2026-09-24,2026-09,Thursday,6,Mess/Food,Low,Online Portal,33,Housekeeping,0,0,,,3,500
+MGH-0440,Old MGH,2026-09-24,2026-09,Thursday,6,Plumbing,Low,Online Portal,10,IT Support,0,1,0.0,2026-09-24,5,500
+MGH-0441,Old MGH,2026-09-24,2026-09,Thursday,5,Electrical,Medium,Hostel Office,10,Electrical,0,1,1.0,2026-09-25,4,500
+MGH-0442,Old MGH,2026-09-24,2026-09,Thursday,4,Laundry,Medium,Online Portal,7,Housekeeping,0,0,,,1,500
+MGH-0443,Old MGH,2026-09-25,2026-09,Friday,4,Electrical,Medium,Caretaker,30,Water Works,0,0,,,1,500
+MGH-0444,Old MGH,2026-09-25,2026-09,Friday,4,Wi-Fi/Internet,Low,Caretaker,37,Electrical,0,1,2.0,2026-09-27,5,500
+MGH-0445,Old MGH,2026-09-25,2026-09,Friday,4,Wi-Fi/Internet,Medium,Hostel Office,8,Electrical,0,0,,,3,500
+MGH-0446,Old MGH,2026-09-25,2026-09,Friday,1,Electrical,High,Online Portal,3,Maintenance,0,1,8.0,2026-10-03,5,500
+MGH-0447,Old MGH,2026-09-25,2026-09,Friday,6,Water Supply,Medium,Online Portal,33,Water Works,0,0,,,1,500
+MGH-0448,Old MGH,2026-09-25,2026-09,Friday,3,Mess/Food,High,Online Portal,13,Water Works,0,1,7.0,2026-10-02,3,500
+MGH-0449,Old MGH,2026-09-25,2026-09,Friday,5,Mess/Food,Low,Online Portal,29,Water Works,0,1,3.0,2026-09-28,5,500
+MGH-0450,Old MGH,2026-09-25,2026-09,Friday,6,Cleanliness,High,Hostel Office,4,Electrical,0,1,2.0,2026-09-27,3,500
+MGH-0451,Old MGH,2026-09-25,2026-09,Friday,3,Wi-Fi/Internet,High,Caretaker,1,Housekeeping,0,1,5.0,2026-09-30,4,500
+MGH-0452,Old MGH,2026-09-25,2026-09,Friday,3,Electrical,Low,Caretaker,10,Electrical,0,1,1.0,2026-09-26,4,500
+MGH-0453,Old MGH,2026-09-26,2026-09,Saturday,3,Electrical,Medium,Phone,3,Water Works,0,1,6.0,2026-10-02,4,500
+MGH-0454,Old MGH,2026-09-26,2026-09,Saturday,3,Electrical,High,Phone,9,Housekeeping,0,1,2.0,2026-09-28,4,500
+MGH-0455,Old MGH,2026-09-26,2026-09,Saturday,5,Security,High,Online Portal,1,Housekeeping,0,0,,,3,500
+MGH-0456,Old MGH,2026-09-26,2026-09,Saturday,5,Mess/Food,High,Online Portal,3,Housekeeping,0,1,10.0,2026-10-06,5,500
+MGH-0457,Old MGH,2026-09-26,2026-09,Saturday,2,Pest Control,Medium,Hostel Office,2,Water Works,0,1,3.0,2026-09-29,4,500
+MGH-0458,Old MGH,2026-09-26,2026-09,Saturday,3,Wi-Fi/Internet,Low,Online Portal,5,Water Works,0,1,1.0,2026-09-27,4,500
+MGH-0459,Old MGH,2026-09-26,2026-09,Saturday,4,Wi-Fi/Internet,Medium,Hostel Office,17,Water Works,0,1,0.0,2026-09-26,5,500
+MGH-0460,Old MGH,2026-09-26,2026-09,Saturday,2,Wi-Fi/Internet,Medium,Caretaker,13,Housekeeping,1,1,0.0,2026-09-26,4,500
+MGH-0461,Old MGH,2026-09-27,2026-09,Sunday,6,Wi-Fi/Internet,Medium,Online Portal,11,Water Works,1,1,2.0,2026-09-29,4,500
+MGH-0462,Old MGH,2026-09-27,2026-09,Sunday,6,Wi-Fi/Internet,Low,Online Portal,15,Hostel Administration,0,1,1.0,2026-09-28,4,500
+MGH-0463,Old MGH,2026-09-27,2026-09,Sunday,1,Plumbing,Medium,Online Portal,2,IT Support,0,1,1.0,2026-09-28,3,500
+MGH-0464,Old MGH,2026-09-27,2026-09,Sunday,4,Plumbing,Low,Caretaker,13,Water Works,0,1,2.0,2026-09-29,2,500
+MGH-0465,Old MGH,2026-09-27,2026-09,Sunday,2,Other,Medium,Hostel Office,9,Hostel Administration,0,1,3.0,2026-09-30,5,500
+MGH-0466,Old MGH,2026-09-27,2026-09,Sunday,2,Wi-Fi/Internet,Low,Hostel Office,32,Hostel Administration,1,0,,,2,500
+MGH-0467,Old MGH,2026-09-27,2026-09,Sunday,4,Other,Medium,Hostel Office,21,Electrical,0,0,,,1,500
+MGH-0468,Old MGH,2026-09-27,2026-09,Sunday,4,Electrical,High,Phone,7,Water Works,0,1,0.0,2026-09-27,4,500
+MGH-0469,Old MGH,2026-09-27,2026-09,Sunday,2,Furniture,Medium,Caretaker,13,Housekeeping,0,1,1.0,2026-09-28,5,500
+MGH-0470,Old MGH,2026-09-27,2026-09,Sunday,3,Electrical,Medium,Hostel Office,10,Maintenance,0,1,3.0,2026-09-30,4,500
+MGH-0471,Old MGH,2026-09-28,2026-09,Monday,2,Electrical,Medium,Caretaker,12,Housekeeping,1,1,1.0,2026-09-29,4,500
+MGH-0472,Old MGH,2026-09-28,2026-09,Monday,3,Plumbing,High,Hostel Office,3,Hostel Administration,0,1,5.0,2026-10-03,2,500
+MGH-0473,Old MGH,2026-09-28,2026-09,Monday,3,Plumbing,Medium,Phone,11,Hostel Administration,0,0,,,3,500
+MGH-0474,Old MGH,2026-09-28,2026-09,Monday,6,Mess/Food,Low,Hostel Office,18,Water Works,0,1,0.0,2026-09-28,5,500
+MGH-0475,Old MGH,2026-09-28,2026-09,Monday,4,Cleanliness,Low,Online Portal,83,Hostel Administration,1,1,3.0,2026-10-01,4,500
+MGH-0476,Old MGH,2026-09-28,2026-09,Monday,5,Furniture,Low,Phone,25,IT Support,0,1,2.0,2026-09-30,4,500
+MGH-0477,Old MGH,2026-09-29,2026-09,Tuesday,5,Wi-Fi/Internet,Medium,Online Portal,1,Water Works,0,1,1.0,2026-09-30,4,500
+MGH-0478,Old MGH,2026-09-29,2026-09,Tuesday,4,Cleanliness,High,Hostel Office,3,Maintenance,0,1,1.0,2026-09-30,5,500
+MGH-0479,Old MGH,2026-09-29,2026-09,Tuesday,3,Wi-Fi/Internet,Medium,Caretaker,8,Electrical,1,1,4.0,2026-10-03,5,500
+MGH-0480,Old MGH,2026-09-29,2026-09,Tuesday,1,Electrical,Medium,Caretaker,19,Electrical,0,0,,,3,500
+MGH-0481,Old MGH,2026-09-30,2026-09,Wednesday,1,Other,Medium,Online Portal,13,Hostel Administration,0,1,3.0,2026-10-03,4,500
+MGH-0482,Old MGH,2026-09-30,2026-09,Wednesday,5,Laundry,Low,Online Portal,26,IT Support,0,1,0.0,2026-09-30,4,500
+MGH-0483,Old MGH,2026-09-30,2026-09,Wednesday,6,Pest Control,Medium,Caretaker,25,Hostel Administration,0,1,2.0,2026-10-02,4,500
+MGH-0484,Old MGH,2026-09-30,2026-09,Wednesday,6,Wi-Fi/Internet,Low,Hostel Office,62,Housekeeping,0,1,2.0,2026-10-02,5,500
+MGH-0485,Old MGH,2026-09-30,2026-09,Wednesday,2,Electrical,Medium,Caretaker,17,Housekeeping,0,0,,,1,500
+MGH-0486,Old MGH,2026-09-30,2026-09,Wednesday,2,Security,High,Online Portal,3,Water Works,0,0,,,1,500
+MGH-0487,Old MGH,2026-09-30,2026-09,Wednesday,1,Cleanliness,Low,Caretaker,16,IT Support,0,0,,,2,500
+MGH-0488,Old MGH,2026-10-01,2026-10,Thursday,2,Plumbing,Medium,Hostel Office,23,Housekeeping,1,1,1.0,2026-10-02,4,500
+MGH-0489,Old MGH,2026-10-01,2026-10,Thursday,2,Cleanliness,High,Online Portal,3,Electrical,1,1,1.0,2026-10-02,5,500
+MGH-0490,Old MGH,2026-10-01,2026-10,Thursday,1,Laundry,Low,Online Portal,20,IT Support,0,1,1.0,2026-10-02,3,500
+MGH-0491,Old MGH,2026-10-01,2026-10,Thursday,2,Water Supply,Low,Online Portal,14,Maintenance,0,1,1.0,2026-10-02,4,500
+MGH-0492,Old MGH,2026-10-01,2026-10,Thursday,3,Pest Control,Medium,Caretaker,4,Electrical,0,1,5.0,2026-10-06,3,500
+MGH-0493,Old MGH,2026-10-01,2026-10,Thursday,1,Laundry,Low,Caretaker,79,Maintenance,1,1,4.0,2026-10-05,4,500
+MGH-0494,Old MGH,2026-10-01,2026-10,Thursday,1,Electrical,Low,Hostel Office,20,Maintenance,0,1,1.0,2026-10-02,5,500
+MGH-0495,Old MGH,2026-10-01,2026-10,Thursday,3,Security,Medium,Hostel Office,27,Electrical,0,0,,,2,500
+MGH-0496,Old MGH,2026-10-02,2026-10,Friday,6,Wi-Fi/Internet,Medium,Online Portal,8,Maintenance,1,1,3.0,2026-10-05,4,500
+MGH-0497,Old MGH,2026-10-02,2026-10,Friday,2,Water Supply,Medium,Online Portal,6,Maintenance,0,0,,,1,500
+MGH-0498,Old MGH,2026-10-02,2026-10,Friday,6,Plumbing,Low,Online Portal,32,Water Works,0,1,3.0,2026-10-05,5,500
+MGH-0499,Old MGH,2026-10-02,2026-10,Friday,3,Other,Medium,Caretaker,21,Electrical,0,1,5.0,2026-10-07,5,500
+MGH-0500,Old MGH,2026-10-02,2026-10,Friday,4,Cleanliness,Medium,Caretaker,22,IT Support,0,1,1.0,2026-10-03,5,500
+MGH-0501,Old MGH,2026-10-02,2026-10,Friday,6,Plumbing,Medium,Hostel Office,9,Maintenance,0,1,0.0,2026-10-02,3,500
+MGH-0502,Old MGH,2026-10-02,2026-10,Friday,4,Wi-Fi/Internet,Medium,Online Portal,17,Hostel Administration,0,1,3.0,2026-10-05,4,500
+MGH-0503,Old MGH,2026-10-02,2026-10,Friday,3,Plumbing,High,Online Portal,3,Electrical,0,1,3.0,2026-10-05,4,500
+MGH-0504,Old MGH,2026-10-02,2026-10,Friday,1,Electrical,Medium,Online Portal,11,Water Works,1,1,0.0,2026-10-02,2,500
+MGH-0505,Old MGH,2026-10-03,2026-10,Saturday,6,Water Supply,Low,Hostel Office,17,IT Support,0,0,,,1,500
+MGH-0506,Old MGH,2026-10-03,2026-10,Saturday,5,Cleanliness,Medium,Online Portal,7,Water Works,0,1,2.0,2026-10-05,3,500
+MGH-0507,Old MGH,2026-10-03,2026-10,Saturday,4,Security,Medium,Online Portal,11,IT Support,0,1,3.0,2026-10-06,3,500
+MGH-0508,Old MGH,2026-10-03,2026-10,Saturday,5,Cleanliness,Low,Hostel Office,8,IT Support,1,1,0.0,2026-10-03,5,500
+MGH-0509,Old MGH,2026-10-03,2026-10,Saturday,3,Pest Control,Low,Phone,40,Water Works,0,1,2.0,2026-10-05,4,500
+MGH-0510,Old MGH,2026-10-03,2026-10,Saturday,2,Wi-Fi/Internet,Medium,Online Portal,7,Water Works,0,1,2.0,2026-10-05,5,500
+MGH-0511,Old MGH,2026-10-04,2026-10,Sunday,3,Water Supply,Low,Online Portal,38,Housekeeping,1,1,2.0,2026-10-06,5,500
+MGH-0512,Old MGH,2026-10-04,2026-10,Sunday,4,Furniture,Low,Online Portal,10,Hostel Administration,0,1,1.0,2026-10-05,4,500
+MGH-0513,Old MGH,2026-10-04,2026-10,Sunday,1,Wi-Fi/Internet,Low,Caretaker,15,Hostel Administration,0,1,1.0,2026-10-05,4,500
+MGH-0514,Old MGH,2026-10-04,2026-10,Sunday,4,Other,Medium,Hostel Office,4,Water Works,1,1,0.0,2026-10-04,5,500
+MGH-0515,Old MGH,2026-10-04,2026-10,Sunday,3,Cleanliness,Low,Hostel Office,8,Hostel Administration,0,1,1.0,2026-10-05,3,500
+MGH-0516,Old MGH,2026-10-04,2026-10,Sunday,3,Electrical,Medium,Online Portal,5,Maintenance,0,0,,,1,500
+MGH-0517,Old MGH,2026-10-04,2026-10,Sunday,2,Water Supply,Medium,Online Portal,5,IT Support,0,1,5.0,2026-10-09,4,500
+MGH-0518,Old MGH,2026-10-04,2026-10,Sunday,3,Laundry,Low,Online Portal,8,IT Support,0,1,0.0,2026-10-04,5,500
+MGH-0519,Old MGH,2026-10-04,2026-10,Sunday,5,Plumbing,Medium,Caretaker,10,Hostel Administration,1,1,2.0,2026-10-06,5,500
+MGH-0520,Old MGH,2026-10-05,2026-10,Monday,1,Wi-Fi/Internet,Low,Hostel Office,31,Maintenance,0,1,3.0,2026-10-08,5,500
+MGH-0521,Old MGH,2026-10-05,2026-10,Monday,3,Mess/Food,Medium,Hostel Office,16,Water Works,0,1,6.0,2026-10-11,4,500
+MGH-0522,Old MGH,2026-10-05,2026-10,Monday,5,Pest Control,Low,Online Portal,4,Maintenance,0,1,1.0,2026-10-06,4,500
+MGH-0523,Old MGH,2026-10-06,2026-10,Tuesday,4,Other,Low,Caretaker,17,Housekeeping,0,1,3.0,2026-10-09,5,500
+MGH-0524,Old MGH,2026-10-06,2026-10,Tuesday,5,Wi-Fi/Internet,Low,Caretaker,15,Water Works,0,1,2.0,2026-10-08,5,500
+MGH-0525,Old MGH,2026-10-06,2026-10,Tuesday,3,Water Supply,Medium,Phone,25,Electrical,0,1,3.0,2026-10-09,4,500
+MGH-0526,Old MGH,2026-10-06,2026-10,Tuesday,1,Cleanliness,Low,Online Portal,17,Hostel Administration,0,0,,,3,500
+MGH-0527,Old MGH,2026-10-06,2026-10,Tuesday,1,Security,High,Phone,4,Hostel Administration,0,1,2.0,2026-10-08,5,500
+MGH-0528,Old MGH,2026-10-06,2026-10,Tuesday,5,Cleanliness,Low,Phone,6,Maintenance,0,1,1.0,2026-10-07,4,500
+MGH-0529,Old MGH,2026-10-06,2026-10,Tuesday,3,Pest Control,Medium,Hostel Office,5,Electrical,0,0,,,1,500
+MGH-0530,Old MGH,2026-10-06,2026-10,Tuesday,1,Cleanliness,Medium,Online Portal,3,Maintenance,0,0,,,1,500
+MGH-0531,Old MGH,2026-10-07,2026-10,Wednesday,4,Furniture,Low,Caretaker,22,Water Works,0,1,4.0,2026-10-11,5,500
+MGH-0532,Old MGH,2026-10-07,2026-10,Wednesday,1,Water Supply,Medium,Online Portal,26,Hostel Administration,0,0,,,1,500
+MGH-0533,Old MGH,2026-10-07,2026-10,Wednesday,2,Wi-Fi/Internet,Low,Phone,11,IT Support,0,1,1.0,2026-10-08,4,500
+MGH-0534,Old MGH,2026-10-07,2026-10,Wednesday,4,Mess/Food,Medium,Online Portal,9,Maintenance,0,1,2.0,2026-10-09,4,500
+MGH-0535,Old MGH,2026-10-07,2026-10,Wednesday,2,Wi-Fi/Internet,Low,Online Portal,10,Electrical,0,0,,,3,500
+MGH-0536,Old MGH,2026-10-07,2026-10,Wednesday,5,Water Supply,High,Hostel Office,3,Maintenance,0,0,,,2,500
+MGH-0537,Old MGH,2026-10-07,2026-10,Wednesday,3,Cleanliness,High,Phone,5,Housekeeping,1,1,3.0,2026-10-10,5,500
+MGH-0538,Old MGH,2026-10-08,2026-10,Thursday,5,Cleanliness,Low,Caretaker,68,Water Works,0,1,0.0,2026-10-08,4,500
+MGH-0539,Old MGH,2026-10-08,2026-10,Thursday,3,Wi-Fi/Internet,Medium,Hostel Office,25,Maintenance,0,1,3.0,2026-10-11,3,500
+MGH-0540,Old MGH,2026-10-08,2026-10,Thursday,4,Plumbing,Medium,Online Portal,30,Hostel Administration,1,1,0.0,2026-10-08,4,500
+MGH-0541,Old MGH,2026-10-08,2026-10,Thursday,1,Plumbing,Low,Hostel Office,39,Electrical,0,0,,,1,500
+MGH-0542,Old MGH,2026-10-08,2026-10,Thursday,1,Water Supply,High,Hostel Office,4,IT Support,0,0,,,2,500
+MGH-0543,Old MGH,2026-10-08,2026-10,Thursday,6,Water Supply,Medium,Caretaker,8,Water Works,0,1,1.0,2026-10-09,5,500
+MGH-0544,Old MGH,2026-10-08,2026-10,Thursday,5,Water Supply,High,Online Portal,2,IT Support,0,0,,,2,500
+MGH-0545,Old MGH,2026-10-08,2026-10,Thursday,1,Plumbing,High,Online Portal,3,Housekeeping,0,0,,,2,500
+MGH-0546,Old MGH,2026-10-08,2026-10,Thursday,3,Cleanliness,Low,Hostel Office,52,Housekeeping,0,1,1.0,2026-10-09,4,500
+MGH-0547,Old MGH,2026-10-08,2026-10,Thursday,6,Electrical,Medium,Caretaker,26,Housekeeping,0,0,,,2,500
+MGH-0548,Old MGH,2026-10-09,2026-10,Friday,3,Pest Control,Medium,Hostel Office,42,Electrical,0,1,5.0,2026-10-14,4,500
+MGH-0549,Old MGH,2026-10-09,2026-10,Friday,4,Mess/Food,Low,Phone,23,Electrical,0,1,1.0,2026-10-10,4,500
+MGH-0550,Old MGH,2026-10-09,2026-10,Friday,6,Electrical,Medium,Online Portal,3,Water Works,1,1,2.0,2026-10-11,3,500
+MGH-0551,Old MGH,2026-10-09,2026-10,Friday,3,Water Supply,High,Hostel Office,6,Hostel Administration,0,1,4.0,2026-10-13,4,500
+MGH-0552,Old MGH,2026-10-09,2026-10,Friday,6,Plumbing,Low,Phone,69,Hostel Administration,0,1,0.0,2026-10-09,4,500
+MGH-0553,Old MGH,2026-10-09,2026-10,Friday,1,Cleanliness,Medium,Hostel Office,28,Electrical,0,1,5.0,2026-10-14,4,500
+MGH-0554,Old MGH,2026-10-09,2026-10,Friday,6,Plumbing,Medium,Phone,7,Electrical,0,1,1.0,2026-10-10,5,500
+MGH-0555,Old MGH,2026-10-09,2026-10,Friday,5,Cleanliness,Low,Hostel Office,7,Maintenance,1,1,3.0,2026-10-12,1,500
+MGH-0556,Old MGH,2026-10-09,2026-10,Friday,4,Water Supply,Medium,Phone,4,Electrical,0,0,,,2,500
+MGH-0557,Old MGH,2026-10-09,2026-10,Friday,2,Mess/Food,High,Caretaker,2,IT Support,0,1,2.0,2026-10-11,3,500
+MGH-0558,Old MGH,2026-10-10,2026-10,Saturday,4,Electrical,Medium,Phone,6,Electrical,0,1,2.0,2026-10-12,3,500
+MGH-0559,Old MGH,2026-10-10,2026-10,Saturday,3,Furniture,Low,Hostel Office,16,Water Works,0,1,5.0,2026-10-15,2,500
+MGH-0560,Old MGH,2026-10-11,2026-10,Sunday,2,Water Supply,Low,Phone,33,Maintenance,0,1,3.0,2026-10-14,3,500
+MGH-0561,Old MGH,2026-10-11,2026-10,Sunday,5,Other,High,Caretaker,3,Housekeeping,0,0,,,3,500
+MGH-0562,Old MGH,2026-10-11,2026-10,Sunday,1,Furniture,Low,Hostel Office,21,Electrical,0,1,2.0,2026-10-13,5,500
+MGH-0563,Old MGH,2026-10-11,2026-10,Sunday,1,Electrical,Medium,Hostel Office,2,Housekeeping,0,1,2.0,2026-10-13,5,500
+MGH-0564,Old MGH,2026-10-11,2026-10,Sunday,1,Water Supply,Low,Caretaker,11,Maintenance,0,1,3.0,2026-10-14,4,500
+MGH-0565,Old MGH,2026-10-11,2026-10,Sunday,5,Cleanliness,Medium,Hostel Office,5,Housekeeping,1,0,,,2,500
+MGH-0566,Old MGH,2026-10-11,2026-10,Sunday,2,Other,High,Phone,1,Water Works,0,1,1.0,2026-10-12,5,500
+MGH-0567,Old MGH,2026-10-12,2026-10,Monday,1,Cleanliness,Medium,Phone,8,Hostel Administration,0,1,1.0,2026-10-13,4,500
+MGH-0568,Old MGH,2026-10-12,2026-10,Monday,5,Water Supply,High,Hostel Office,1,Electrical,1,1,4.0,2026-10-16,2,500
+MGH-0569,Old MGH,2026-10-12,2026-10,Monday,1,Plumbing,Low,Online Portal,14,Housekeeping,0,1,0.0,2026-10-12,5,500
+MGH-0570,Old MGH,2026-10-12,2026-10,Monday,3,Cleanliness,Medium,Online Portal,11,Water Works,0,0,,,3,500
+MGH-0571,Old MGH,2026-10-12,2026-10,Monday,3,Mess/Food,Medium,Online Portal,26,Housekeeping,1,1,3.0,2026-10-15,3,500
+MGH-0572,Old MGH,2026-10-12,2026-10,Monday,5,Furniture,Medium,Caretaker,5,IT Support,1,1,2.0,2026-10-14,4,500
+MGH-0573,Old MGH,2026-10-12,2026-10,Monday,6,Wi-Fi/Internet,Low,Hostel Office,22,Housekeeping,0,1,0.0,2026-10-12,4,500
+MGH-0574,Old MGH,2026-10-13,2026-10,Tuesday,5,Security,High,Online Portal,3,Hostel Administration,0,0,,,1,500
+MGH-0575,Old MGH,2026-10-13,2026-10,Tuesday,2,Mess/Food,Low,Caretaker,5,IT Support,1,1,2.0,2026-10-15,5,500
+MGH-0576,Old MGH,2026-10-13,2026-10,Tuesday,3,Cleanliness,Medium,Hostel Office,27,Hostel Administration,0,1,7.0,2026-10-20,4,500
+MGH-0577,Old MGH,2026-10-13,2026-10,Tuesday,3,Furniture,High,Caretaker,5,Water Works,0,0,,,3,500
+MGH-0578,Old MGH,2026-10-13,2026-10,Tuesday,1,Wi-Fi/Internet,Low,Hostel Office,29,Housekeeping,0,1,2.0,2026-10-15,5,500
+MGH-0579,Old MGH,2026-10-13,2026-10,Tuesday,1,Water Supply,Medium,Online Portal,29,Electrical,0,0,,,1,500
+MGH-0580,Old MGH,2026-10-14,2026-10,Wednesday,6,Cleanliness,Low,Hostel Office,14,Maintenance,1,1,1.0,2026-10-15,5,500
+MGH-0581,Old MGH,2026-10-14,2026-10,Wednesday,3,Electrical,Medium,Phone,3,IT Support,1,1,4.0,2026-10-18,5,500
+MGH-0582,Old MGH,2026-10-14,2026-10,Wednesday,1,Mess/Food,Low,Caretaker,10,Water Works,0,1,0.0,2026-10-14,4,500
+MGH-0583,Old MGH,2026-10-14,2026-10,Wednesday,5,Security,Medium,Caretaker,3,Housekeeping,0,1,3.0,2026-10-17,4,500
+MGH-0584,Old MGH,2026-10-14,2026-10,Wednesday,5,Laundry,Low,Caretaker,44,Maintenance,0,1,2.0,2026-10-16,5,500
+MGH-0585,Old MGH,2026-10-14,2026-10,Wednesday,5,Other,Medium,Phone,35,Water Works,0,1,1.0,2026-10-15,4,500
+MGH-0586,Old MGH,2026-10-14,2026-10,Wednesday,3,Pest Control,Low,Caretaker,22,Electrical,0,0,,,1,500
+MGH-0587,Old MGH,2026-10-14,2026-10,Wednesday,1,Pest Control,Low,Online Portal,33,IT Support,0,1,1.0,2026-10-15,4,500
+MGH-0588,Old MGH,2026-10-15,2026-10,Thursday,5,Pest Control,Low,Caretaker,40,Maintenance,0,1,1.0,2026-10-16,3,500
+MGH-0589,Old MGH,2026-10-15,2026-10,Thursday,2,Wi-Fi/Internet,Medium,Phone,31,Maintenance,0,1,1.0,2026-10-16,4,500
+MGH-0590,Old MGH,2026-10-15,2026-10,Thursday,3,Wi-Fi/Internet,Medium,Caretaker,34,Hostel Administration,0,1,1.0,2026-10-16,3,500
+MGH-0591,Old MGH,2026-10-15,2026-10,Thursday,3,Electrical,Medium,Hostel Office,2,Water Works,0,1,1.0,2026-10-16,4,500
+MGH-0592,Old MGH,2026-10-15,2026-10,Thursday,1,Water Supply,High,Online Portal,3,Maintenance,1,0,,,2,500
+MGH-0593,Old MGH,2026-10-15,2026-10,Thursday,3,Cleanliness,Medium,Phone,10,Maintenance,0,1,1.0,2026-10-16,5,500
+MGH-0594,Old MGH,2026-10-15,2026-10,Thursday,5,Electrical,Medium,Hostel Office,6,Housekeeping,0,1,4.0,2026-10-19,4,500
+MGH-0595,Old MGH,2026-10-16,2026-10,Friday,3,Furniture,High,Hostel Office,3,Water Works,0,1,2.0,2026-10-18,5,500
+MGH-0596,Old MGH,2026-10-16,2026-10,Friday,2,Cleanliness,Low,Caretaker,28,Housekeeping,0,1,1.0,2026-10-17,5,500
+MGH-0597,Old MGH,2026-10-16,2026-10,Friday,3,Electrical,Low,Online Portal,27,Hostel Administration,0,0,,,1,500
+MGH-0598,Old MGH,2026-10-16,2026-10,Friday,5,Laundry,Medium,Hostel Office,19,IT Support,0,1,5.0,2026-10-21,4,500
+MGH-0599,Old MGH,2026-10-16,2026-10,Friday,5,Mess/Food,Low,Online Portal,21,IT Support,0,1,1.0,2026-10-17,3,500
+MGH-0600,Old MGH,2026-10-16,2026-10,Friday,3,Electrical,Medium,Online Portal,1,Electrical,0,1,1.0,2026-10-17,5,500
+MGH-0601,Old MGH,2026-10-17,2026-10,Saturday,2,Plumbing,Medium,Online Portal,8,Water Works,0,1,3.0,2026-10-20,4,500
+MGH-0602,Old MGH,2026-10-17,2026-10,Saturday,4,Cleanliness,Low,Caretaker,26,Hostel Administration,0,1,1.0,2026-10-18,4,500
+MGH-0603,Old MGH,2026-10-17,2026-10,Saturday,1,Laundry,Medium,Caretaker,20,Maintenance,0,0,,,1,500
+MGH-0604,Old MGH,2026-10-17,2026-10,Saturday,3,Laundry,High,Phone,8,Water Works,0,0,,,1,500
+MGH-0605,Old MGH,2026-10-17,2026-10,Saturday,5,Plumbing,Medium,Phone,9,Hostel Administration,0,1,4.0,2026-10-21,5,500
+MGH-0606,Old MGH,2026-10-18,2026-10,Sunday,5,Pest Control,Medium,Online Portal,6,Housekeeping,0,1,0.0,2026-10-18,5,500
+MGH-0607,Old MGH,2026-10-18,2026-10,Sunday,6,Plumbing,Medium,Caretaker,10,Water Works,1,1,2.0,2026-10-20,2,500
+MGH-0608,Old MGH,2026-10-18,2026-10,Sunday,4,Cleanliness,High,Hostel Office,1,Housekeeping,0,1,1.0,2026-10-19,4,500
+MGH-0609,Old MGH,2026-10-18,2026-10,Sunday,2,Other,Low,Hostel Office,13,Electrical,0,1,0.0,2026-10-18,4,500
+MGH-0610,Old MGH,2026-10-18,2026-10,Sunday,6,Electrical,Low,Caretaker,46,Water Works,0,1,2.0,2026-10-20,4,500
+MGH-0611,Old MGH,2026-10-18,2026-10,Sunday,3,Electrical,Medium,Caretaker,10,Electrical,0,1,2.0,2026-10-20,3,500
+MGH-0612,Old MGH,2026-10-18,2026-10,Sunday,2,Wi-Fi/Internet,Medium,Online Portal,13,Water Works,0,0,,,1,500
+MGH-0613,Old MGH,2026-10-18,2026-10,Sunday,5,Furniture,Low,Phone,6,Electrical,1,1,2.0,2026-10-20,5,500
+MGH-0614,Old MGH,2026-10-18,2026-10,Sunday,5,Security,Medium,Online Portal,20,Housekeeping,0,1,1.0,2026-10-19,4,500
+MGH-0615,Old MGH,2026-10-19,2026-10,Monday,1,Other,Low,Online Portal,18,Water Works,0,1,2.0,2026-10-21,5,500
+MGH-0616,Old MGH,2026-10-19,2026-10,Monday,5,Plumbing,High,Online Portal,5,Housekeeping,0,1,2.0,2026-10-21,4,500
+MGH-0617,Old MGH,2026-10-19,2026-10,Monday,4,Plumbing,Low,Hostel Office,30,Water Works,0,1,1.0,2026-10-20,4,500
+MGH-0618,Old MGH,2026-10-20,2026-10,Tuesday,3,Laundry,Low,Online Portal,40,Maintenance,1,1,0.0,2026-10-20,4,500
+MGH-0619,Old MGH,2026-10-20,2026-10,Tuesday,5,Cleanliness,Low,Online Portal,23,Maintenance,1,1,2.0,2026-10-22,3,500
+MGH-0620,Old MGH,2026-10-20,2026-10,Tuesday,2,Mess/Food,Low,Online Portal,18,Maintenance,0,1,1.0,2026-10-21,3,500
+MGH-0621,Old MGH,2026-10-20,2026-10,Tuesday,4,Water Supply,Medium,Hostel Office,3,Electrical,0,1,3.0,2026-10-23,5,500
+MGH-0622,Old MGH,2026-10-20,2026-10,Tuesday,4,Plumbing,Low,Caretaker,5,Maintenance,0,1,0.0,2026-10-20,5,500
+MGH-0623,Old MGH,2026-10-20,2026-10,Tuesday,1,Laundry,Low,Online Portal,23,Housekeeping,0,1,1.0,2026-10-21,5,500
+MGH-0624,Old MGH,2026-10-20,2026-10,Tuesday,2,Electrical,Low,Caretaker,26,Maintenance,0,1,1.0,2026-10-21,3,500
+MGH-0625,Old MGH,2026-10-20,2026-10,Tuesday,1,Wi-Fi/Internet,Low,Hostel Office,29,Water Works,1,1,2.0,2026-10-22,2,500
+MGH-0626,Old MGH,2026-10-21,2026-10,Wednesday,3,Furniture,Low,Online Portal,10,Maintenance,0,1,1.0,2026-10-22,3,500
+MGH-0627,Old MGH,2026-10-21,2026-10,Wednesday,1,Wi-Fi/Internet,Low,Caretaker,13,Hostel Administration,0,1,4.0,2026-10-25,5,500
+MGH-0628,Old MGH,2026-10-21,2026-10,Wednesday,2,Water Supply,Medium,Online Portal,11,Hostel Administration,0,0,,,2,500
+MGH-0629,Old MGH,2026-10-21,2026-10,Wednesday,2,Water Supply,Low,Hostel Office,14,Water Works,0,1,1.0,2026-10-22,4,500
+MGH-0630,Old MGH,2026-10-21,2026-10,Wednesday,2,Other,Low,Hostel Office,89,Water Works,0,1,2.0,2026-10-23,5,500
+MGH-0631,Old MGH,2026-10-21,2026-10,Wednesday,1,Other,Low,Hostel Office,13,Water Works,0,1,1.0,2026-10-22,3,500
+MGH-0632,Old MGH,2026-10-21,2026-10,Wednesday,2,Wi-Fi/Internet,Medium,Online Portal,14,Hostel Administration,0,1,4.0,2026-10-25,4,500
+MGH-0633,Old MGH,2026-10-21,2026-10,Wednesday,3,Plumbing,High,Online Portal,8,IT Support,1,1,2.0,2026-10-23,3,500
+MGH-0634,Old MGH,2026-10-21,2026-10,Wednesday,3,Pest Control,High,Hostel Office,8,IT Support,0,1,2.0,2026-10-23,4,500
+MGH-0635,Old MGH,2026-10-21,2026-10,Wednesday,3,Other,Medium,Phone,7,Housekeeping,0,1,2.0,2026-10-23,5,500
+MGH-0636,Old MGH,2026-10-21,2026-10,Wednesday,6,Cleanliness,Medium,Hostel Office,15,IT Support,0,1,4.0,2026-10-25,5,500
+MGH-0637,Old MGH,2026-10-22,2026-10,Thursday,6,Wi-Fi/Internet,Low,Online Portal,28,Housekeeping,0,1,2.0,2026-10-24,3,500
+MGH-0638,Old MGH,2026-10-22,2026-10,Thursday,5,Wi-Fi/Internet,Medium,Phone,16,Maintenance,0,0,,,1,500
+MGH-0639,Old MGH,2026-10-22,2026-10,Thursday,4,Plumbing,Medium,Hostel Office,11,Hostel Administration,1,1,5.0,2026-10-27,4,500
+MGH-0640,Old MGH,2026-10-22,2026-10,Thursday,3,Water Supply,High,Hostel Office,8,Water Works,0,0,,,1,500
+MGH-0641,Old MGH,2026-10-23,2026-10,Friday,4,Cleanliness,Medium,Hostel Office,12,Water Works,0,1,1.0,2026-10-24,4,500
+MGH-0642,Old MGH,2026-10-23,2026-10,Friday,3,Pest Control,Medium,Hostel Office,3,Electrical,0,0,,,2,500
+MGH-0643,Old MGH,2026-10-23,2026-10,Friday,3,Laundry,Medium,Online Portal,12,Water Works,0,1,0.0,2026-10-23,4,500
+MGH-0644,Old MGH,2026-10-23,2026-10,Friday,1,Laundry,Medium,Hostel Office,13,IT Support,1,1,2.0,2026-10-25,4,500
+MGH-0645,Old MGH,2026-10-23,2026-10,Friday,1,Wi-Fi/Internet,Low,Hostel Office,35,Maintenance,0,1,1.0,2026-10-24,3,500
+MGH-0646,Old MGH,2026-10-23,2026-10,Friday,4,Cleanliness,High,Caretaker,5,Hostel Administration,0,1,9.0,2026-11-01,5,500
+MGH-0647,Old MGH,2026-10-23,2026-10,Friday,2,Pest Control,Low,Caretaker,63,Hostel Administration,1,1,0.0,2026-10-23,4,500
+MGH-0648,Old MGH,2026-10-23,2026-10,Friday,1,Laundry,High,Hostel Office,4,Hostel Administration,0,1,1.0,2026-10-24,4,500
+MGH-0649,Old MGH,2026-10-24,2026-10,Saturday,2,Wi-Fi/Internet,Medium,Online Portal,7,Housekeeping,0,1,6.0,2026-10-30,4,500
+MGH-0650,Old MGH,2026-10-24,2026-10,Saturday,5,Mess/Food,Low,Online Portal,50,Electrical,0,1,1.0,2026-10-25,5,500
+MGH-0651,Old MGH,2026-10-24,2026-10,Saturday,5,Plumbing,Medium,Caretaker,9,Maintenance,0,0,,,1,500
+MGH-0652,Old MGH,2026-10-24,2026-10,Saturday,4,Mess/Food,Low,Caretaker,21,Water Works,0,1,1.0,2026-10-25,2,500
+MGH-0653,Old MGH,2026-10-24,2026-10,Saturday,6,Plumbing,Medium,Hostel Office,13,Hostel Administration,1,1,1.0,2026-10-25,5,500
+MGH-0654,Old MGH,2026-10-25,2026-10,Sunday,4,Electrical,High,Hostel Office,5,Maintenance,0,1,7.0,2026-11-01,5,500
+MGH-0655,Old MGH,2026-10-25,2026-10,Sunday,4,Wi-Fi/Internet,Medium,Online Portal,15,Water Works,0,1,7.0,2026-11-01,3,500
+MGH-0656,Old MGH,2026-10-25,2026-10,Sunday,1,Plumbing,Medium,Caretaker,17,Maintenance,1,1,5.0,2026-10-30,4,500
+MGH-0657,Old MGH,2026-10-25,2026-10,Sunday,2,Plumbing,Low,Caretaker,12,Water Works,0,0,,,3,500
+MGH-0658,Old MGH,2026-10-25,2026-10,Sunday,1,Plumbing,Low,Hostel Office,8,Maintenance,0,0,,,1,500
+MGH-0659,Old MGH,2026-10-25,2026-10,Sunday,6,Wi-Fi/Internet,Low,Online Portal,8,Hostel Administration,0,1,0.0,2026-10-25,3,500
+MGH-0660,Old MGH,2026-10-25,2026-10,Sunday,3,Pest Control,Low,Hostel Office,46,Electrical,0,1,1.0,2026-10-26,4,500
+MGH-0661,Old MGH,2026-10-25,2026-10,Sunday,5,Plumbing,Medium,Phone,9,Housekeeping,0,1,1.0,2026-10-26,4,500
+MGH-0662,Old MGH,2026-10-25,2026-10,Sunday,5,Water Supply,Medium,Caretaker,18,Water Works,0,1,1.0,2026-10-26,4,500
+MGH-0663,Old MGH,2026-10-25,2026-10,Sunday,5,Laundry,Low,Online Portal,34,Hostel Administration,0,1,1.0,2026-10-26,4,500
+MGH-0664,Old MGH,2026-10-25,2026-10,Sunday,3,Electrical,Medium,Hostel Office,11,Housekeeping,0,1,2.0,2026-10-27,4,500
+MGH-0665,Old MGH,2026-10-26,2026-10,Monday,4,Plumbing,Medium,Online Portal,5,Hostel Administration,0,1,3.0,2026-10-29,4,500
+MGH-0666,Old MGH,2026-10-26,2026-10,Monday,6,Mess/Food,Low,Online Portal,34,Maintenance,0,1,1.0,2026-10-27,4,500
+MGH-0667,Old MGH,2026-10-26,2026-10,Monday,6,Laundry,Medium,Caretaker,10,Housekeeping,0,1,3.0,2026-10-29,5,500
+MGH-0668,Old MGH,2026-10-26,2026-10,Monday,3,Wi-Fi/Internet,Medium,Online Portal,4,Hostel Administration,0,0,,,1,500
+MGH-0669,Old MGH,2026-10-26,2026-10,Monday,3,Laundry,Low,Caretaker,14,Electrical,0,1,1.0,2026-10-27,4,500
+MGH-0670,Old MGH,2026-10-26,2026-10,Monday,2,Plumbing,Medium,Hostel Office,2,IT Support,0,0,,,2,500
+MGH-0671,Old MGH,2026-10-26,2026-10,Monday,5,Cleanliness,Low,Hostel Office,15,Housekeeping,0,1,8.0,2026-11-03,4,500
+MGH-0672,Old MGH,2026-10-27,2026-10,Tuesday,2,Pest Control,Low,Online Portal,22,Housekeeping,0,1,1.0,2026-10-28,2,500
+MGH-0673,Old MGH,2026-10-27,2026-10,Tuesday,2,Electrical,Medium,Hostel Office,10,Water Works,0,1,3.0,2026-10-30,4,500
+MGH-0674,Old MGH,2026-10-27,2026-10,Tuesday,5,Pest Control,Low,Online Portal,17,IT Support,0,1,0.0,2026-10-27,5,500
+MGH-0675,Old MGH,2026-10-27,2026-10,Tuesday,2,Wi-Fi/Internet,Low,Phone,22,Water Works,0,1,2.0,2026-10-29,3,500
+MGH-0676,Old MGH,2026-10-28,2026-10,Wednesday,5,Pest Control,Medium,Hostel Office,15,IT Support,0,0,,,2,500
+MGH-0677,Old MGH,2026-10-28,2026-10,Wednesday,2,Wi-Fi/Internet,Low,Hostel Office,38,Hostel Administration,0,1,1.0,2026-10-29,5,500
+MGH-0678,Old MGH,2026-10-28,2026-10,Wednesday,2,Cleanliness,Medium,Hostel Office,21,Housekeeping,1,1,2.0,2026-10-30,4,500
+MGH-0679,Old MGH,2026-10-28,2026-10,Wednesday,6,Electrical,Medium,Hostel Office,6,Water Works,0,1,2.0,2026-10-30,3,500
+MGH-0680,Old MGH,2026-10-28,2026-10,Wednesday,6,Electrical,High,Caretaker,9,IT Support,1,1,2.0,2026-10-30,5,500
+MGH-0681,Old MGH,2026-10-28,2026-10,Wednesday,2,Pest Control,Medium,Caretaker,10,Water Works,0,0,,,1,500
+MGH-0682,Old MGH,2026-10-28,2026-10,Wednesday,6,Plumbing,High,Hostel Office,3,Hostel Administration,0,1,6.0,2026-11-03,5,500
+MGH-0683,Old MGH,2026-10-28,2026-10,Wednesday,2,Plumbing,Medium,Caretaker,4,Electrical,0,1,1.0,2026-10-29,5,500
+MGH-0684,Old MGH,2026-10-28,2026-10,Wednesday,4,Electrical,Low,Phone,28,Electrical,0,1,1.0,2026-10-29,2,500
+MGH-0685,Old MGH,2026-10-28,2026-10,Wednesday,6,Electrical,Medium,Caretaker,14,Electrical,1,1,0.0,2026-10-28,5,500
+MGH-0686,Old MGH,2026-10-29,2026-10,Thursday,5,Laundry,Low,Online Portal,13,Housekeeping,0,1,1.0,2026-10-30,4,500
+MGH-0687,Old MGH,2026-10-29,2026-10,Thursday,1,Cleanliness,Medium,Online Portal,7,Housekeeping,1,1,1.0,2026-10-30,4,500
+MGH-0688,Old MGH,2026-10-30,2026-10,Friday,1,Other,Medium,Online Portal,9,Maintenance,0,1,2.0,2026-11-01,4,500
+MGH-0689,Old MGH,2026-10-30,2026-10,Friday,5,Plumbing,Low,Caretaker,16,Hostel Administration,0,1,1.0,2026-10-31,4,500
+MGH-0690,Old MGH,2026-10-30,2026-10,Friday,3,Water Supply,High,Phone,2,Hostel Administration,0,0,,,2,500
+MGH-0691,Old MGH,2026-10-30,2026-10,Friday,4,Wi-Fi/Internet,Low,Online Portal,8,IT Support,0,1,1.0,2026-10-31,5,500
+MGH-0692,Old MGH,2026-10-30,2026-10,Friday,6,Cleanliness,Medium,Hostel Office,22,Electrical,0,1,4.0,2026-11-03,3,500
+MGH-0693,Old MGH,2026-10-30,2026-10,Friday,6,Mess/Food,Medium,Phone,7,Water Works,1,1,3.0,2026-11-02,4,500
+MGH-0694,Old MGH,2026-10-30,2026-10,Friday,2,Other,Low,Caretaker,27,Electrical,0,1,0.0,2026-10-30,4,500
+MGH-0695,Old MGH,2026-10-30,2026-10,Friday,5,Mess/Food,Medium,Online Portal,16,Electrical,1,1,2.0,2026-11-01,4,500
+MGH-0696,Old MGH,2026-10-30,2026-10,Friday,3,Electrical,High,Phone,6,Hostel Administration,1,1,3.0,2026-11-02,4,500
+MGH-0697,Old MGH,2026-10-30,2026-10,Friday,5,Electrical,Low,Online Portal,32,Hostel Administration,0,1,1.0,2026-10-31,4,500
+MGH-0698,Old MGH,2026-10-30,2026-10,Friday,6,Water Supply,Medium,Online Portal,14,IT Support,0,0,,,2,500
+MGH-0699,Old MGH,2026-10-31,2026-10,Saturday,2,Cleanliness,Low,Online Portal,12,Electrical,0,1,1.0,2026-11-01,4,500
+MGH-0700,Old MGH,2026-10-31,2026-10,Saturday,3,Pest Control,Medium,Caretaker,8,Maintenance,0,1,1.0,2026-11-01,3,500
+MGH-0701,Old MGH,2026-10-31,2026-10,Saturday,3,Furniture,Low,Caretaker,44,Hostel Administration,1,1,1.0,2026-11-01,4,500
+MGH-0702,Old MGH,2026-11-01,2026-11,Sunday,6,Furniture,High,Online Portal,3,Electrical,1,1,2.0,2026-11-03,3,500
+MGH-0703,Old MGH,2026-11-01,2026-11,Sunday,3,Laundry,Medium,Online Portal,10,Water Works,1,1,0.0,2026-11-01,2,500
+MGH-0704,Old MGH,2026-11-01,2026-11,Sunday,5,Water Supply,Low,Online Portal,30,Housekeeping,0,1,1.0,2026-11-02,2,500
+MGH-0705,Old MGH,2026-11-02,2026-11,Monday,6,Plumbing,Low,Hostel Office,55,Housekeeping,0,1,4.0,2026-11-06,4,500
+MGH-0706,Old MGH,2026-11-02,2026-11,Monday,3,Plumbing,Medium,Online Portal,21,Hostel Administration,0,1,2.0,2026-11-04,5,500
+MGH-0707,Old MGH,2026-11-02,2026-11,Monday,3,Furniture,Medium,Hostel Office,5,IT Support,1,0,,,2,500
+MGH-0708,Old MGH,2026-11-02,2026-11,Monday,2,Wi-Fi/Internet,Medium,Online Portal,13,Housekeeping,0,0,,,1,500
+MGH-0709,Old MGH,2026-11-02,2026-11,Monday,1,Electrical,Low,Hostel Office,24,Housekeeping,0,1,1.0,2026-11-03,5,500
+MGH-0710,Old MGH,2026-11-02,2026-11,Monday,5,Wi-Fi/Internet,Low,Online Portal,16,Electrical,0,1,0.0,2026-11-02,3,500
+MGH-0711,Old MGH,2026-11-02,2026-11,Monday,2,Pest Control,High,Caretaker,4,IT Support,0,0,,,3,500
+MGH-0712,Old MGH,2026-11-03,2026-11,Tuesday,1,Laundry,Medium,Hostel Office,6,IT Support,0,1,2.0,2026-11-05,4,500
+MGH-0713,Old MGH,2026-11-03,2026-11,Tuesday,4,Furniture,Medium,Online Portal,9,Maintenance,0,0,,,1,500
+MGH-0714,Old MGH,2026-11-03,2026-11,Tuesday,4,Cleanliness,Medium,Caretaker,7,Housekeeping,1,1,1.0,2026-11-04,4,500
+MGH-0715,Old MGH,2026-11-03,2026-11,Tuesday,6,Cleanliness,High,Online Portal,5,IT Support,0,1,2.0,2026-11-05,4,500
+MGH-0716,Old MGH,2026-11-03,2026-11,Tuesday,6,Wi-Fi/Internet,Low,Hostel Office,16,Maintenance,0,1,1.0,2026-11-04,5,500
+MGH-0717,Old MGH,2026-11-03,2026-11,Tuesday,4,Cleanliness,Low,Online Portal,57,Hostel Administration,0,1,1.0,2026-11-04,3,500
+MGH-0718,Old MGH,2026-11-03,2026-11,Tuesday,2,Furniture,High,Online Portal,5,Hostel Administration,0,0,,,3,500
+MGH-0719,Old MGH,2026-11-03,2026-11,Tuesday,4,Water Supply,High,Online Portal,4,IT Support,0,1,3.0,2026-11-06,5,500
+MGH-0720,Old MGH,2026-11-03,2026-11,Tuesday,1,Plumbing,Low,Hostel Office,17,Maintenance,0,1,1.0,2026-11-04,5,500
+MGH-0721,Old MGH,2026-11-03,2026-11,Tuesday,4,Plumbing,Low,Online Portal,16,IT Support,0,1,0.0,2026-11-03,5,500
+MGH-0722,Old MGH,2026-11-04,2026-11,Wednesday,4,Electrical,Medium,Online Portal,4,Hostel Administration,0,1,1.0,2026-11-05,3,500
+MGH-0723,Old MGH,2026-11-04,2026-11,Wednesday,4,Mess/Food,Low,Hostel Office,36,Maintenance,0,1,1.0,2026-11-05,4,500
+MGH-0724,Old MGH,2026-11-04,2026-11,Wednesday,4,Water Supply,Low,Online Portal,50,Water Works,0,0,,,2,500
+MGH-0725,Old MGH,2026-11-04,2026-11,Wednesday,3,Electrical,High,Hostel Office,3,Hostel Administration,0,0,,,1,500
+MGH-0726,Old MGH,2026-11-04,2026-11,Wednesday,4,Mess/Food,Low,Online Portal,44,Maintenance,0,1,3.0,2026-11-07,2,500
+MGH-0727,Old MGH,2026-11-05,2026-11,Thursday,5,Wi-Fi/Internet,Medium,Caretaker,44,Electrical,0,1,5.0,2026-11-10,4,500
+MGH-0728,Old MGH,2026-11-05,2026-11,Thursday,3,Wi-Fi/Internet,Low,Hostel Office,69,Water Works,0,1,1.0,2026-11-06,3,500
+MGH-0729,Old MGH,2026-11-05,2026-11,Thursday,6,Security,Low,Online Portal,49,Hostel Administration,0,1,1.0,2026-11-06,5,500
+MGH-0730,Old MGH,2026-11-05,2026-11,Thursday,4,Plumbing,Medium,Online Portal,4,Water Works,0,1,2.0,2026-11-07,4,500
+MGH-0731,Old MGH,2026-11-05,2026-11,Thursday,6,Electrical,Medium,Online Portal,4,IT Support,0,1,2.0,2026-11-07,4,500
+MGH-0732,Old MGH,2026-11-05,2026-11,Thursday,2,Furniture,Medium,Caretaker,16,IT Support,0,0,,,3,500
+MGH-0733,Old MGH,2026-11-05,2026-11,Thursday,3,Electrical,Low,Online Portal,21,IT Support,0,1,2.0,2026-11-07,4,500
+MGH-0734,Old MGH,2026-11-05,2026-11,Thursday,3,Water Supply,High,Hostel Office,1,IT Support,0,0,,,2,500
+MGH-0735,Old MGH,2026-11-05,2026-11,Thursday,6,Electrical,Medium,Caretaker,8,Water Works,0,1,3.0,2026-11-08,2,500
+MGH-0736,Old MGH,2026-11-05,2026-11,Thursday,6,Plumbing,Medium,Phone,16,Maintenance,0,0,,,1,500
+MGH-0737,Old MGH,2026-11-05,2026-11,Thursday,1,Electrical,Low,Phone,18,Electrical,0,1,1.0,2026-11-06,3,500
+MGH-0738,Old MGH,2026-11-05,2026-11,Thursday,5,Wi-Fi/Internet,Low,Hostel Office,21,Maintenance,0,1,6.0,2026-11-11,4,500
+MGH-0739,Old MGH,2026-11-06,2026-11,Friday,4,Electrical,Medium,Hostel Office,4,Water Works,0,0,,,1,500
+MGH-0740,Old MGH,2026-11-06,2026-11,Friday,3,Plumbing,Medium,Online Portal,7,Water Works,0,1,2.0,2026-11-08,4,500
+MGH-0741,Old MGH,2026-11-06,2026-11,Friday,4,Mess/Food,Low,Hostel Office,32,Maintenance,1,1,0.0,2026-11-06,3,500
+MGH-0742,Old MGH,2026-11-06,2026-11,Friday,4,Cleanliness,Low,Hostel Office,14,Maintenance,0,1,1.0,2026-11-07,2,500
+MGH-0743,Old MGH,2026-11-06,2026-11,Friday,6,Cleanliness,Low,Caretaker,46,Electrical,0,1,2.0,2026-11-08,4,500
+MGH-0744,Old MGH,2026-11-06,2026-11,Friday,4,Plumbing,Low,Online Portal,21,Electrical,0,0,,,1,500
+MGH-0745,Old MGH,2026-11-07,2026-11,Saturday,2,Cleanliness,Low,Hostel Office,28,IT Support,0,1,0.0,2026-11-07,5,500
+MGH-0746,Old MGH,2026-11-07,2026-11,Saturday,5,Electrical,Low,Hostel Office,32,Housekeeping,0,1,0.0,2026-11-07,5,500
+MGH-0747,Old MGH,2026-11-07,2026-11,Saturday,3,Furniture,Low,Online Portal,31,Housekeeping,0,1,2.0,2026-11-09,5,500
+MGH-0748,Old MGH,2026-11-07,2026-11,Saturday,4,Electrical,Medium,Online Portal,5,Maintenance,0,0,,,2,500
+MGH-0749,Old MGH,2026-11-08,2026-11,Sunday,6,Mess/Food,Low,Caretaker,11,IT Support,1,0,,,2,500
+MGH-0750,Old MGH,2026-11-08,2026-11,Sunday,5,Security,Medium,Hostel Office,1,Water Works,1,0,,,2,500
+MGH-0751,Old MGH,2026-11-08,2026-11,Sunday,6,Plumbing,Medium,Hostel Office,8,IT Support,0,1,4.0,2026-11-12,5,500
+MGH-0752,Old MGH,2026-11-08,2026-11,Sunday,3,Plumbing,Medium,Online Portal,5,Water Works,1,1,3.0,2026-11-11,5,500
+MGH-0753,Old MGH,2026-11-08,2026-11,Sunday,2,Plumbing,Low,Online Portal,14,Hostel Administration,1,1,1.0,2026-11-09,4,500
+MGH-0754,Old MGH,2026-11-09,2026-11,Monday,5,Furniture,Medium,Online Portal,9,Hostel Administration,0,0,,,2,500
+MGH-0755,Old MGH,2026-11-09,2026-11,Monday,1,Plumbing,High,Caretaker,5,IT Support,0,1,11.0,2026-11-20,5,500
+MGH-0756,Old MGH,2026-11-09,2026-11,Monday,2,Mess/Food,Medium,Online Portal,9,Maintenance,0,1,2.0,2026-11-11,1,500
+MGH-0757,Old MGH,2026-11-09,2026-11,Monday,6,Pest Control,High,Online Portal,4,Housekeeping,0,1,1.0,2026-11-10,4,500
+MGH-0758,Old MGH,2026-11-09,2026-11,Monday,1,Laundry,Medium,Caretaker,13,Housekeeping,0,1,1.0,2026-11-10,4,500
+MGH-0759,Old MGH,2026-11-09,2026-11,Monday,5,Wi-Fi/Internet,Low,Hostel Office,20,Water Works,0,1,0.0,2026-11-09,5,500
+MGH-0760,Old MGH,2026-11-09,2026-11,Monday,4,Other,Medium,Caretaker,19,Hostel Administration,0,1,1.0,2026-11-10,4,500
+MGH-0761,Old MGH,2026-11-09,2026-11,Monday,1,Plumbing,Medium,Online Portal,10,IT Support,0,1,1.0,2026-11-10,4,500
+MGH-0762,Old MGH,2026-11-09,2026-11,Monday,1,Cleanliness,High,Online Portal,11,Housekeeping,0,0,,,1,500
+MGH-0763,Old MGH,2026-11-10,2026-11,Tuesday,2,Cleanliness,Medium,Caretaker,4,Water Works,0,1,0.0,2026-11-10,4,500
+MGH-0764,Old MGH,2026-11-10,2026-11,Tuesday,3,Security,Low,Online Portal,16,Water Works,1,0,,,3,500
+MGH-0765,Old MGH,2026-11-10,2026-11,Tuesday,3,Furniture,Medium,Online Portal,6,Water Works,1,1,3.0,2026-11-13,5,500
+MGH-0766,Old MGH,2026-11-10,2026-11,Tuesday,2,Laundry,Low,Hostel Office,24,IT Support,0,1,1.0,2026-11-11,4,500
+MGH-0767,Old MGH,2026-11-10,2026-11,Tuesday,2,Electrical,Medium,Phone,4,IT Support,0,1,1.0,2026-11-11,3,500
+MGH-0768,Old MGH,2026-11-10,2026-11,Tuesday,6,Other,Medium,Online Portal,3,Housekeeping,1,1,1.0,2026-11-11,5,500
+MGH-0769,Old MGH,2026-11-10,2026-11,Tuesday,3,Wi-Fi/Internet,Medium,Hostel Office,5,Housekeeping,0,1,4.0,2026-11-14,5,500
+MGH-0770,Old MGH,2026-11-11,2026-11,Wednesday,2,Wi-Fi/Internet,Medium,Phone,3,Electrical,1,0,,,2,500
+MGH-0771,Old MGH,2026-11-11,2026-11,Wednesday,2,Other,Medium,Phone,9,Electrical,0,0,,,1,500
+MGH-0772,Old MGH,2026-11-11,2026-11,Wednesday,3,Cleanliness,Medium,Online Portal,12,IT Support,0,0,,,1,500
+MGH-0773,Old MGH,2026-11-11,2026-11,Wednesday,5,Cleanliness,Medium,Hostel Office,2,Housekeeping,0,1,2.0,2026-11-13,5,500
+MGH-0774,Old MGH,2026-11-11,2026-11,Wednesday,6,Furniture,Medium,Online Portal,8,Maintenance,0,1,6.0,2026-11-17,4,500
+MGH-0775,Old MGH,2026-11-11,2026-11,Wednesday,1,Plumbing,Medium,Hostel Office,21,Maintenance,0,1,6.0,2026-11-17,4,500
+MGH-0776,Old MGH,2026-11-11,2026-11,Wednesday,4,Cleanliness,Low,Hostel Office,49,Hostel Administration,0,1,0.0,2026-11-11,5,500
+MGH-0777,Old MGH,2026-11-11,2026-11,Wednesday,6,Electrical,Medium,Online Portal,17,Housekeeping,1,1,0.0,2026-11-11,4,500
+MGH-0778,Old MGH,2026-11-11,2026-11,Wednesday,4,Plumbing,Low,Hostel Office,2,IT Support,0,1,0.0,2026-11-11,5,500
+MGH-0779,Old MGH,2026-11-11,2026-11,Wednesday,4,Mess/Food,Medium,Hostel Office,11,Hostel Administration,0,1,4.0,2026-11-15,4,500
+MGH-0780,Old MGH,2026-11-11,2026-11,Wednesday,1,Furniture,Medium,Phone,22,Maintenance,0,1,1.0,2026-11-12,4,500
+MGH-0781,Old MGH,2026-11-11,2026-11,Wednesday,2,Cleanliness,Medium,Online Portal,7,Hostel Administration,0,0,,,3,500
+MGH-0782,Old MGH,2026-11-12,2026-11,Thursday,3,Cleanliness,Low,Caretaker,7,Water Works,0,0,,,3,500
+MGH-0783,Old MGH,2026-11-12,2026-11,Thursday,2,Wi-Fi/Internet,Low,Caretaker,42,IT Support,0,1,1.0,2026-11-13,5,500
+MGH-0784,Old MGH,2026-11-12,2026-11,Thursday,6,Water Supply,Medium,Online Portal,23,Housekeeping,0,0,,,2,500
+MGH-0785,Old MGH,2026-11-12,2026-11,Thursday,2,Security,Medium,Caretaker,10,Water Works,0,1,3.0,2026-11-15,4,500
+MGH-0786,Old MGH,2026-11-12,2026-11,Thursday,3,Security,Low,Caretaker,7,Electrical,0,1,0.0,2026-11-12,3,500
+MGH-0787,Old MGH,2026-11-12,2026-11,Thursday,4,Cleanliness,Medium,Online Portal,2,Electrical,0,0,,,1,500
+MGH-0788,Old MGH,2026-11-12,2026-11,Thursday,4,Cleanliness,Medium,Phone,13,Hostel Administration,1,0,,,3,500
+MGH-0789,Old MGH,2026-11-12,2026-11,Thursday,1,Wi-Fi/Internet,Low,Hostel Office,12,Electrical,0,0,,,1,500
+MGH-0790,Old MGH,2026-11-12,2026-11,Thursday,6,Furniture,Low,Phone,19,Water Works,0,1,2.0,2026-11-14,5,500
+MGH-0791,Old MGH,2026-11-12,2026-11,Thursday,6,Wi-Fi/Internet,High,Online Portal,4,Hostel Administration,0,0,,,3,500
+MGH-0792,Old MGH,2026-11-12,2026-11,Thursday,3,Water Supply,Medium,Hostel Office,5,IT Support,1,0,,,3,500
+MGH-0793,Old MGH,2026-11-12,2026-11,Thursday,1,Furniture,Medium,Hostel Office,2,Electrical,0,1,6.0,2026-11-18,5,500
+MGH-0794,Old MGH,2026-11-12,2026-11,Thursday,1,Cleanliness,Low,Caretaker,14,Hostel Administration,0,1,2.0,2026-11-14,4,500
+MGH-0795,Old MGH,2026-11-13,2026-11,Friday,6,Cleanliness,Low,Online Portal,22,Water Works,0,1,1.0,2026-11-14,4,500
+MGH-0796,Old MGH,2026-11-13,2026-11,Friday,2,Cleanliness,Low,Hostel Office,23,IT Support,0,1,2.0,2026-11-15,5,500
+MGH-0797,Old MGH,2026-11-13,2026-11,Friday,6,Plumbing,Medium,Hostel Office,6,Maintenance,0,1,1.0,2026-11-14,3,500
+MGH-0798,Old MGH,2026-11-13,2026-11,Friday,2,Electrical,Low,Online Portal,46,Housekeeping,0,1,1.0,2026-11-14,3,500
+MGH-0799,Old MGH,2026-11-13,2026-11,Friday,1,Pest Control,Low,Caretaker,8,Housekeeping,0,1,1.0,2026-11-14,5,500
+MGH-0800,Old MGH,2026-11-13,2026-11,Friday,3,Cleanliness,Medium,Phone,19,Electrical,0,1,1.0,2026-11-14,4,500
+MGH-0801,Old MGH,2026-11-13,2026-11,Friday,4,Electrical,High,Online Portal,5,Housekeeping,1,1,2.0,2026-11-15,4,500
+MGH-0802,Old MGH,2026-11-14,2026-11,Saturday,2,Furniture,Medium,Hostel Office,7,Maintenance,0,1,3.0,2026-11-17,3,500
+MGH-0803,Old MGH,2026-11-14,2026-11,Saturday,1,Pest Control,Medium,Hostel Office,14,Water Works,0,0,,,2,500
+MGH-0804,Old MGH,2026-11-14,2026-11,Saturday,1,Electrical,Medium,Online Portal,8,Housekeeping,0,1,1.0,2026-11-15,5,500
+MGH-0805,Old MGH,2026-11-14,2026-11,Saturday,1,Laundry,Medium,Caretaker,3,Water Works,0,1,0.0,2026-11-14,4,500
+MGH-0806,Old MGH,2026-11-14,2026-11,Saturday,2,Security,Medium,Phone,4,Housekeeping,0,1,0.0,2026-11-14,4,500
+MGH-0807,Old MGH,2026-11-14,2026-11,Saturday,2,Furniture,Medium,Online Portal,8,Water Works,0,1,0.0,2026-11-14,4,500
+MGH-0808,Old MGH,2026-11-14,2026-11,Saturday,4,Water Supply,Medium,Online Portal,7,Water Works,0,0,,,3,500
+MGH-0809,Old MGH,2026-11-14,2026-11,Saturday,4,Plumbing,Medium,Online Portal,19,Maintenance,0,1,3.0,2026-11-17,5,500
+MGH-0810,Old MGH,2026-11-15,2026-11,Sunday,2,Security,High,Online Portal,3,Housekeeping,0,0,,,1,500
+MGH-0811,Old MGH,2026-11-15,2026-11,Sunday,2,Cleanliness,High,Online Portal,2,Water Works,0,1,2.0,2026-11-17,4,500
+MGH-0812,Old MGH,2026-11-15,2026-11,Sunday,2,Security,Low,Phone,11,IT Support,0,1,1.0,2026-11-16,3,500
+MGH-0813,Old MGH,2026-11-15,2026-11,Sunday,1,Furniture,Low,Online Portal,10,Electrical,0,1,2.0,2026-11-17,4,500
+MGH-0814,Old MGH,2026-11-15,2026-11,Sunday,1,Plumbing,Low,Caretaker,10,Water Works,0,1,0.0,2026-11-15,3,500
+MGH-0815,Old MGH,2026-11-15,2026-11,Sunday,6,Plumbing,Low,Online Portal,6,Electrical,1,1,1.0,2026-11-16,4,500
+MGH-0816,Old MGH,2026-11-15,2026-11,Sunday,5,Water Supply,Medium,Hostel Office,11,Hostel Administration,0,0,,,2,500
+MGH-0817,Old MGH,2026-11-15,2026-11,Sunday,6,Furniture,Low,Hostel Office,18,Water Works,1,1,1.0,2026-11-16,4,500
+MGH-0818,Old MGH,2026-11-15,2026-11,Sunday,3,Plumbing,Medium,Online Portal,9,Electrical,0,1,3.0,2026-11-18,3,500
+MGH-0819,Old MGH,2026-11-15,2026-11,Sunday,4,Pest Control,Medium,Online Portal,2,Electrical,0,1,2.0,2026-11-17,3,500
+MGH-0820,Old MGH,2026-11-16,2026-11,Monday,5,Mess/Food,High,Online Portal,6,Hostel Administration,0,1,2.0,2026-11-18,3,500
+MGH-0821,Old MGH,2026-11-16,2026-11,Monday,4,Wi-Fi/Internet,Low,Phone,28,IT Support,0,1,1.0,2026-11-17,5,500
+MGH-0822,Old MGH,2026-11-17,2026-11,Tuesday,3,Wi-Fi/Internet,Low,Hostel Office,53,Water Works,0,0,,,1,500
+MGH-0823,Old MGH,2026-11-17,2026-11,Tuesday,3,Plumbing,Low,Phone,27,Water Works,0,1,0.0,2026-11-17,3,500
+MGH-0824,Old MGH,2026-11-17,2026-11,Tuesday,3,Pest Control,Low,Phone,60,Maintenance,0,1,1.0,2026-11-18,5,500
+MGH-0825,Old MGH,2026-11-17,2026-11,Tuesday,1,Cleanliness,Low,Online Portal,11,Water Works,1,1,0.0,2026-11-17,3,500
+MGH-0826,Old MGH,2026-11-17,2026-11,Tuesday,5,Mess/Food,High,Online Portal,11,Housekeeping,0,1,2.0,2026-11-19,5,500
+MGH-0827,Old MGH,2026-11-17,2026-11,Tuesday,2,Cleanliness,Low,Hostel Office,28,Hostel Administration,0,1,2.0,2026-11-19,4,500
+MGH-0828,Old MGH,2026-11-18,2026-11,Wednesday,3,Furniture,Low,Online Portal,25,Electrical,0,1,3.0,2026-11-21,5,500
+MGH-0829,Old MGH,2026-11-18,2026-11,Wednesday,2,Cleanliness,Medium,Caretaker,9,Maintenance,0,1,5.0,2026-11-23,4,500
+MGH-0830,Old MGH,2026-11-18,2026-11,Wednesday,6,Electrical,Medium,Caretaker,7,IT Support,1,0,,,1,500
+MGH-0831,Old MGH,2026-11-18,2026-11,Wednesday,4,Pest Control,Medium,Online Portal,6,IT Support,0,1,0.0,2026-11-18,5,500
+MGH-0832,Old MGH,2026-11-18,2026-11,Wednesday,4,Wi-Fi/Internet,Low,Online Portal,56,IT Support,1,1,1.0,2026-11-19,5,500
+MGH-0833,Old MGH,2026-11-18,2026-11,Wednesday,5,Wi-Fi/Internet,Medium,Phone,8,Electrical,0,1,2.0,2026-11-20,4,500
+MGH-0834,Old MGH,2026-11-18,2026-11,Wednesday,3,Other,Low,Phone,28,Housekeeping,0,1,2.0,2026-11-20,5,500
+MGH-0835,Old MGH,2026-11-18,2026-11,Wednesday,1,Other,Medium,Online Portal,16,Hostel Administration,0,1,1.0,2026-11-19,4,500
+MGH-0836,Old MGH,2026-11-18,2026-11,Wednesday,2,Mess/Food,Medium,Caretaker,16,Water Works,0,1,2.0,2026-11-20,5,500
+MGH-0837,Old MGH,2026-11-19,2026-11,Thursday,3,Electrical,High,Hostel Office,5,Hostel Administration,0,0,,,2,500
+MGH-0838,Old MGH,2026-11-19,2026-11,Thursday,4,Furniture,Low,Hostel Office,54,Electrical,0,1,1.0,2026-11-20,2,500
+MGH-0839,Old MGH,2026-11-19,2026-11,Thursday,1,Mess/Food,Medium,Hostel Office,13,Hostel Administration,0,1,0.0,2026-11-19,5,500
+MGH-0840,Old MGH,2026-11-19,2026-11,Thursday,1,Cleanliness,Low,Hostel Office,12,Housekeeping,1,1,2.0,2026-11-21,5,500
+MGH-0841,Old MGH,2026-11-19,2026-11,Thursday,5,Plumbing,Low,Caretaker,15,Hostel Administration,0,1,1.0,2026-11-20,5,500
+MGH-0842,Old MGH,2026-11-19,2026-11,Thursday,6,Laundry,Low,Online Portal,5,Hostel Administration,0,1,2.0,2026-11-21,3,500
+MGH-0843,Old MGH,2026-11-19,2026-11,Thursday,1,Wi-Fi/Internet,Medium,Hostel Office,12,Maintenance,0,1,4.0,2026-11-23,5,500
+MGH-0844,Old MGH,2026-11-20,2026-11,Friday,4,Furniture,Low,Online Portal,30,Hostel Administration,0,1,1.0,2026-11-21,4,500
+MGH-0845,Old MGH,2026-11-20,2026-11,Friday,5,Other,Medium,Online Portal,16,IT Support,1,1,3.0,2026-11-23,4,500
+MGH-0846,Old MGH,2026-11-20,2026-11,Friday,2,Furniture,Low,Online Portal,28,Water Works,0,0,,,3,500
+MGH-0847,Old MGH,2026-11-20,2026-11,Friday,3,Wi-Fi/Internet,Medium,Hostel Office,9,IT Support,0,0,,,2,500
+MGH-0848,Old MGH,2026-11-20,2026-11,Friday,3,Cleanliness,Medium,Phone,10,Electrical,0,1,2.0,2026-11-22,5,500
+MGH-0849,Old MGH,2026-11-20,2026-11,Friday,5,Wi-Fi/Internet,Low,Hostel Office,20,Hostel Administration,0,1,1.0,2026-11-21,4,500
+MGH-0850,Old MGH,2026-11-20,2026-11,Friday,2,Plumbing,Low,Caretaker,38,Maintenance,0,0,,,1,500
+MGH-0851,Old MGH,2026-11-20,2026-11,Friday,6,Laundry,Low,Hostel Office,3,Water Works,0,0,,,3,500
+MGH-0852,Old MGH,2026-11-21,2026-11,Saturday,6,Laundry,Medium,Phone,7,Electrical,0,0,,,2,500
+MGH-0853,Old MGH,2026-11-21,2026-11,Saturday,6,Cleanliness,Low,Caretaker,8,Water Works,0,1,1.0,2026-11-22,4,500
+MGH-0854,Old MGH,2026-11-21,2026-11,Saturday,4,Cleanliness,Medium,Hostel Office,34,Housekeeping,0,1,6.0,2026-11-27,4,500
+MGH-0855,Old MGH,2026-11-21,2026-11,Saturday,4,Mess/Food,Medium,Hostel Office,22,Electrical,0,1,6.0,2026-11-27,3,500
+MGH-0856,Old MGH,2026-11-21,2026-11,Saturday,6,Plumbing,Medium,Caretaker,7,Electrical,0,0,,,2,500
+MGH-0857,Old MGH,2026-11-21,2026-11,Saturday,5,Wi-Fi/Internet,Medium,Online Portal,3,Electrical,0,1,2.0,2026-11-23,4,500
+MGH-0858,Old MGH,2026-11-21,2026-11,Saturday,4,Wi-Fi/Internet,Medium,Online Portal,4,Hostel Administration,0,1,1.0,2026-11-22,5,500
+MGH-0859,Old MGH,2026-11-21,2026-11,Saturday,4,Water Supply,High,Hostel Office,8,Water Works,1,0,,,3,500
+MGH-0860,Old MGH,2026-11-21,2026-11,Saturday,1,Electrical,Low,Hostel Office,5,Water Works,0,1,1.0,2026-11-22,5,500
+MGH-0861,Old MGH,2026-11-22,2026-11,Sunday,1,Water Supply,High,Online Portal,4,IT Support,0,0,,,1,500
+MGH-0862,Old MGH,2026-11-22,2026-11,Sunday,6,Cleanliness,Low,Caretaker,34,Housekeeping,0,1,2.0,2026-11-24,5,500
+MGH-0863,Old MGH,2026-11-22,2026-11,Sunday,1,Furniture,Medium,Hostel Office,3,Hostel Administration,0,1,1.0,2026-11-23,2,500
+MGH-0864,Old MGH,2026-11-22,2026-11,Sunday,5,Plumbing,Medium,Caretaker,10,Electrical,0,0,,,2,500
+MGH-0865,Old MGH,2026-11-22,2026-11,Sunday,2,Wi-Fi/Internet,Medium,Phone,7,Hostel Administration,0,0,,,2,500
+MGH-0866,Old MGH,2026-11-22,2026-11,Sunday,5,Wi-Fi/Internet,Medium,Hostel Office,6,Housekeeping,0,1,6.0,2026-11-28,5,500
+MGH-0867,Old MGH,2026-11-22,2026-11,Sunday,3,Electrical,Medium,Online Portal,6,Housekeeping,0,0,,,1,500
+MGH-0868,Old MGH,2026-11-22,2026-11,Sunday,1,Plumbing,Low,Hostel Office,36,Housekeeping,0,1,2.0,2026-11-24,3,500
+MGH-0869,Old MGH,2026-11-22,2026-11,Sunday,5,Electrical,Medium,Online Portal,25,Water Works,0,1,3.0,2026-11-25,5,500
+MGH-0870,Old MGH,2026-11-23,2026-11,Monday,6,Cleanliness,Medium,Online Portal,8,Water Works,0,1,4.0,2026-11-27,4,500
+MGH-0871,Old MGH,2026-11-23,2026-11,Monday,6,Plumbing,Medium,Online Portal,13,Water Works,0,1,2.0,2026-11-25,5,500
+MGH-0872,Old MGH,2026-11-23,2026-11,Monday,6,Security,Medium,Hostel Office,10,Maintenance,1,1,1.0,2026-11-24,5,500
+MGH-0873,Old MGH,2026-11-23,2026-11,Monday,6,Cleanliness,Low,Phone,4,Maintenance,0,1,1.0,2026-11-24,4,500
+MGH-0874,Old MGH,2026-11-23,2026-11,Monday,6,Laundry,Low,Online Portal,16,Hostel Administration,0,1,2.0,2026-11-25,4,500
+MGH-0875,Old MGH,2026-11-24,2026-11,Tuesday,2,Other,Low,Online Portal,3,Hostel Administration,1,1,2.0,2026-11-26,4,500
+MGH-0876,Old MGH,2026-11-24,2026-11,Tuesday,1,Plumbing,Low,Online Portal,13,Maintenance,0,1,0.0,2026-11-24,5,500
+MGH-0877,Old MGH,2026-11-24,2026-11,Tuesday,1,Water Supply,High,Hostel Office,4,Hostel Administration,0,0,,,3,500
+MGH-0878,Old MGH,2026-11-25,2026-11,Wednesday,5,Mess/Food,Medium,Phone,16,Electrical,0,1,1.0,2026-11-26,4,500
+MGH-0879,Old MGH,2026-11-25,2026-11,Wednesday,1,Water Supply,Low,Online Portal,24,Hostel Administration,0,1,2.0,2026-11-27,5,500
+MGH-0880,Old MGH,2026-11-25,2026-11,Wednesday,1,Wi-Fi/Internet,Medium,Online Portal,18,Hostel Administration,0,1,5.0,2026-11-30,4,500
+MGH-0881,Old MGH,2026-11-26,2026-11,Thursday,5,Wi-Fi/Internet,Medium,Hostel Office,5,IT Support,0,1,2.0,2026-11-28,4,500
+MGH-0882,Old MGH,2026-11-26,2026-11,Thursday,6,Plumbing,Low,Online Portal,46,Electrical,0,1,3.0,2026-11-29,5,500
+MGH-0883,Old MGH,2026-11-26,2026-11,Thursday,4,Wi-Fi/Internet,Low,Online Portal,50,Water Works,1,1,0.0,2026-11-26,5,500
+MGH-0884,Old MGH,2026-11-26,2026-11,Thursday,3,Other,Low,Online Portal,3,Maintenance,0,0,,,1,500
+MGH-0885,Old MGH,2026-11-27,2026-11,Friday,5,Other,Low,Caretaker,4,Housekeeping,0,1,2.0,2026-11-29,4,500
+MGH-0886,Old MGH,2026-11-27,2026-11,Friday,2,Plumbing,Medium,Caretaker,9,IT Support,0,1,2.0,2026-11-29,3,500
+MGH-0887,Old MGH,2026-11-27,2026-11,Friday,4,Water Supply,High,Hostel Office,3,Maintenance,0,1,6.0,2026-12-03,3,500
+MGH-0888,Old MGH,2026-11-27,2026-11,Friday,2,Cleanliness,Low,Phone,14,Housekeeping,0,1,4.0,2026-12-01,4,500
+MGH-0889,Old MGH,2026-11-28,2026-11,Saturday,5,Mess/Food,Medium,Online Portal,12,Water Works,0,0,,,3,500
+MGH-0890,Old MGH,2026-11-28,2026-11,Saturday,2,Plumbing,Low,Caretaker,37,Maintenance,0,1,1.0,2026-11-29,4,500
+MGH-0891,Old MGH,2026-11-28,2026-11,Saturday,5,Security,Medium,Hostel Office,5,Housekeeping,1,0,,,1,500
+MGH-0892,Old MGH,2026-11-28,2026-11,Saturday,2,Laundry,Medium,Online Portal,21,Maintenance,0,1,1.0,2026-11-29,5,500
+MGH-0893,Old MGH,2026-11-28,2026-11,Saturday,6,Plumbing,Low,Online Portal,11,IT Support,0,1,1.0,2026-11-29,3,500
+MGH-0894,Old MGH,2026-11-28,2026-11,Saturday,1,Plumbing,Low,Hostel Office,75,Maintenance,0,0,,,1,500
+MGH-0895,Old MGH,2026-11-28,2026-11,Saturday,6,Laundry,Medium,Phone,23,Electrical,0,1,1.0,2026-11-29,5,500
+MGH-0896,Old MGH,2026-11-29,2026-11,Sunday,6,Electrical,High,Online Portal,3,IT Support,0,0,,,1,500
+MGH-0897,Old MGH,2026-11-29,2026-11,Sunday,1,Wi-Fi/Internet,Low,Hostel Office,6,Electrical,0,1,1.0,2026-11-30,4,500
+MGH-0898,Old MGH,2026-11-29,2026-11,Sunday,1,Mess/Food,Low,Online Portal,12,Electrical,0,1,1.0,2026-11-30,4,500
+MGH-0899,Old MGH,2026-11-29,2026-11,Sunday,2,Furniture,Low,Caretaker,10,Hostel Administration,0,1,0.0,2026-11-29,3,500
+MGH-0900,Old MGH,2026-11-29,2026-11,Sunday,4,Cleanliness,Medium,Caretaker,15,Water Works,1,1,3.0,2026-12-02,4,500
+MGH-0901,Old MGH,2026-11-30,2026-11,Monday,3,Wi-Fi/Internet,Medium,Online Portal,1,Maintenance,0,0,,,1,500
+MGH-0902,Old MGH,2026-11-30,2026-11,Monday,4,Plumbing,Medium,Online Portal,2,Hostel Administration,0,1,4.0,2026-12-04,4,500
+MGH-0903,Old MGH,2026-11-30,2026-11,Monday,1,Other,Medium,Hostel Office,14,Housekeeping,0,1,8.0,2026-12-08,5,500
+MGH-0904,Old MGH,2026-11-30,2026-11,Monday,6,Cleanliness,Medium,Caretaker,5,Maintenance,0,0,,,1,500
+MGH-0905,Old MGH,2026-11-30,2026-11,Monday,2,Electrical,High,Phone,3,Hostel Administration,1,1,3.0,2026-12-03,4,500
+MGH-0906,Old MGH,2026-12-01,2026-12,Tuesday,1,Cleanliness,Low,Online Portal,34,Housekeeping,0,1,0.0,2026-12-01,4,500
+MGH-0907,Old MGH,2026-12-01,2026-12,Tuesday,3,Other,Medium,Caretaker,19,Electrical,0,1,1.0,2026-12-02,5,500
+MGH-0908,Old MGH,2026-12-01,2026-12,Tuesday,4,Plumbing,Low,Hostel Office,44,Maintenance,1,1,2.0,2026-12-03,3,500
+MGH-0909,Old MGH,2026-12-01,2026-12,Tuesday,1,Mess/Food,Low,Phone,32,Hostel Administration,0,1,3.0,2026-12-04,5,500
+MGH-0910,Old MGH,2026-12-01,2026-12,Tuesday,4,Water Supply,High,Hostel Office,3,Electrical,0,1,3.0,2026-12-04,4,500
+MGH-0911,Old MGH,2026-12-02,2026-12,Wednesday,6,Laundry,Medium,Hostel Office,8,IT Support,0,0,,,3,500
+MGH-0912,Old MGH,2026-12-02,2026-12,Wednesday,4,Other,High,Online Portal,3,Electrical,0,1,1.0,2026-12-03,4,500
+MGH-0913,Old MGH,2026-12-02,2026-12,Wednesday,5,Laundry,Low,Online Portal,7,Hostel Administration,0,1,2.0,2026-12-04,3,500
+MGH-0914,Old MGH,2026-12-02,2026-12,Wednesday,2,Security,Medium,Caretaker,5,Water Works,1,1,5.0,2026-12-07,4,500
+MGH-0915,Old MGH,2026-12-02,2026-12,Wednesday,5,Plumbing,Medium,Online Portal,20,IT Support,0,1,3.0,2026-12-05,3,500
+MGH-0916,Old MGH,2026-12-02,2026-12,Wednesday,2,Laundry,Low,Caretaker,11,Housekeeping,0,1,4.0,2026-12-06,5,500
+MGH-0917,Old MGH,2026-12-02,2026-12,Wednesday,6,Furniture,Low,Phone,7,IT Support,0,1,4.0,2026-12-06,4,500
+MGH-0918,Old MGH,2026-12-02,2026-12,Wednesday,2,Furniture,Medium,Phone,21,Housekeeping,0,0,,,2,500
+MGH-0919,Old MGH,2026-12-02,2026-12,Wednesday,5,Mess/Food,Low,Caretaker,23,Hostel Administration,0,1,2.0,2026-12-04,3,500
+MGH-0920,Old MGH,2026-12-02,2026-12,Wednesday,2,Other,High,Online Portal,12,Water Works,0,1,1.0,2026-12-03,5,500
+MGH-0921,Old MGH,2026-12-02,2026-12,Wednesday,2,Water Supply,Low,Online Portal,53,Maintenance,0,1,0.0,2026-12-02,4,500
+MGH-0922,Old MGH,2026-12-03,2026-12,Thursday,6,Wi-Fi/Internet,Low,Hostel Office,7,Water Works,0,1,0.0,2026-12-03,5,500
+MGH-0923,Old MGH,2026-12-03,2026-12,Thursday,6,Wi-Fi/Internet,Medium,Hostel Office,9,Electrical,0,0,,,2,500
+MGH-0924,Old MGH,2026-12-03,2026-12,Thursday,4,Cleanliness,Low,Caretaker,8,Electrical,0,1,2.0,2026-12-05,4,500
+MGH-0925,Old MGH,2026-12-03,2026-12,Thursday,4,Cleanliness,High,Online Portal,2,Housekeeping,0,1,3.0,2026-12-06,5,500
+MGH-0926,Old MGH,2026-12-03,2026-12,Thursday,5,Cleanliness,Medium,Online Portal,7,Electrical,0,1,3.0,2026-12-06,4,500
+MGH-0927,Old MGH,2026-12-03,2026-12,Thursday,1,Plumbing,Low,Hostel Office,30,Hostel Administration,0,0,,,2,500
+MGH-0928,Old MGH,2026-12-03,2026-12,Thursday,6,Plumbing,Medium,Online Portal,15,Hostel Administration,1,0,,,1,500
+MGH-0929,Old MGH,2026-12-03,2026-12,Thursday,4,Pest Control,Medium,Phone,14,Maintenance,0,0,,,2,500
+MGH-0930,Old MGH,2026-12-04,2026-12,Friday,4,Wi-Fi/Internet,Medium,Online Portal,8,Electrical,0,1,2.0,2026-12-06,4,500
+MGH-0931,Old MGH,2026-12-04,2026-12,Friday,4,Security,High,Phone,7,Housekeeping,0,0,,,1,500
+MGH-0932,Old MGH,2026-12-04,2026-12,Friday,3,Furniture,Medium,Online Portal,3,Water Works,0,1,3.0,2026-12-07,5,500
+MGH-0933,Old MGH,2026-12-04,2026-12,Friday,4,Plumbing,Medium,Caretaker,12,IT Support,1,1,3.0,2026-12-07,2,500
+MGH-0934,Old MGH,2026-12-04,2026-12,Friday,2,Electrical,Medium,Hostel Office,10,Water Works,0,1,0.0,2026-12-04,4,500
+MGH-0935,Old MGH,2026-12-04,2026-12,Friday,3,Electrical,Medium,Online Portal,8,Maintenance,0,1,1.0,2026-12-05,3,500
+MGH-0936,Old MGH,2026-12-04,2026-12,Friday,3,Other,High,Hostel Office,5,IT Support,0,1,3.0,2026-12-07,4,500
+MGH-0937,Old MGH,2026-12-04,2026-12,Friday,1,Electrical,Medium,Online Portal,4,Electrical,0,1,0.0,2026-12-04,5,500
+MGH-0938,Old MGH,2026-12-04,2026-12,Friday,3,Wi-Fi/Internet,Medium,Phone,14,Electrical,1,1,0.0,2026-12-04,3,500
+MGH-0939,Old MGH,2026-12-04,2026-12,Friday,3,Security,Medium,Online Portal,10,Water Works,1,1,0.0,2026-12-04,4,500
+MGH-0940,Old MGH,2026-12-04,2026-12,Friday,2,Other,Medium,Hostel Office,2,Maintenance,0,0,,,2,500
+MGH-0941,Old MGH,2026-12-05,2026-12,Saturday,4,Electrical,High,Caretaker,4,Maintenance,0,0,,,3,500
+MGH-0942,Old MGH,2026-12-05,2026-12,Saturday,6,Plumbing,Low,Hostel Office,13,Housekeeping,0,1,0.0,2026-12-05,3,500
+MGH-0943,Old MGH,2026-12-06,2026-12,Sunday,5,Electrical,Medium,Online Portal,21,Water Works,0,1,2.0,2026-12-08,5,500
+MGH-0944,Old MGH,2026-12-06,2026-12,Sunday,4,Plumbing,Medium,Caretaker,4,IT Support,1,0,,,2,500
+MGH-0945,Old MGH,2026-12-06,2026-12,Sunday,1,Electrical,Medium,Online Portal,4,Maintenance,0,1,2.0,2026-12-08,4,500
+MGH-0946,Old MGH,2026-12-06,2026-12,Sunday,5,Furniture,Medium,Caretaker,13,Water Works,1,1,1.0,2026-12-07,4,500
+MGH-0947,Old MGH,2026-12-06,2026-12,Sunday,2,Mess/Food,Low,Online Portal,17,Housekeeping,0,1,0.0,2026-12-06,4,500
+MGH-0948,Old MGH,2026-12-06,2026-12,Sunday,6,Wi-Fi/Internet,Low,Caretaker,17,Water Works,0,1,1.0,2026-12-07,4,500
+MGH-0949,Old MGH,2026-12-06,2026-12,Sunday,3,Water Supply,Medium,Phone,38,Electrical,0,1,2.0,2026-12-08,3,500
+MGH-0950,Old MGH,2026-12-06,2026-12,Sunday,1,Electrical,Medium,Phone,15,Hostel Administration,0,1,1.0,2026-12-07,4,500
+MGH-0951,Old MGH,2026-12-06,2026-12,Sunday,5,Laundry,Medium,Hostel Office,7,Electrical,0,1,3.0,2026-12-09,4,500
+MGH-0952,Old MGH,2026-12-07,2026-12,Monday,5,Furniture,Medium,Phone,2,Hostel Administration,0,1,2.0,2026-12-09,4,500
+MGH-0953,Old MGH,2026-12-07,2026-12,Monday,1,Mess/Food,Medium,Hostel Office,7,Housekeeping,0,1,0.0,2026-12-07,3,500
+MGH-0954,Old MGH,2026-12-07,2026-12,Monday,6,Security,High,Caretaker,1,Water Works,0,1,2.0,2026-12-09,4,500
+MGH-0955,Old MGH,2026-12-07,2026-12,Monday,3,Cleanliness,Medium,Hostel Office,5,IT Support,0,1,3.0,2026-12-10,4,500
+MGH-0956,Old MGH,2026-12-07,2026-12,Monday,3,Plumbing,Medium,Hostel Office,5,Maintenance,1,1,1.0,2026-12-08,4,500
+MGH-0957,Old MGH,2026-12-07,2026-12,Monday,1,Electrical,Medium,Caretaker,20,Maintenance,0,1,3.0,2026-12-10,5,500
+MGH-0958,Old MGH,2026-12-07,2026-12,Monday,1,Wi-Fi/Internet,Low,Hostel Office,5,Housekeeping,0,1,2.0,2026-12-09,4,500
+MGH-0959,Old MGH,2026-12-08,2026-12,Tuesday,3,Security,Medium,Online Portal,18,Electrical,0,1,2.0,2026-12-10,4,500
+MGH-0960,Old MGH,2026-12-08,2026-12,Tuesday,1,Cleanliness,Medium,Phone,13,IT Support,0,1,2.0,2026-12-10,2,500
+MGH-0961,Old MGH,2026-12-08,2026-12,Tuesday,4,Pest Control,Medium,Hostel Office,13,Maintenance,1,1,1.0,2026-12-09,5,500
+MGH-0962,Old MGH,2026-12-08,2026-12,Tuesday,6,Furniture,Medium,Hostel Office,4,IT Support,0,1,3.0,2026-12-11,4,500
+MGH-0963,Old MGH,2026-12-08,2026-12,Tuesday,4,Electrical,Low,Online Portal,33,Electrical,0,1,1.0,2026-12-09,4,500
+MGH-0964,Old MGH,2026-12-08,2026-12,Tuesday,6,Cleanliness,Medium,Hostel Office,4,Electrical,0,1,3.0,2026-12-11,3,500
+MGH-0965,Old MGH,2026-12-08,2026-12,Tuesday,6,Water Supply,Medium,Hostel Office,25,Housekeeping,0,0,,,1,500
+MGH-0966,Old MGH,2026-12-08,2026-12,Tuesday,6,Water Supply,Medium,Hostel Office,20,IT Support,0,1,0.0,2026-12-08,5,500
+MGH-0967,Old MGH,2026-12-08,2026-12,Tuesday,3,Wi-Fi/Internet,Medium,Online Portal,28,Housekeeping,0,0,,,1,500
+MGH-0968,Old MGH,2026-12-08,2026-12,Tuesday,1,Electrical,Medium,Online Portal,10,Housekeeping,0,1,2.0,2026-12-10,4,500
+MGH-0969,Old MGH,2026-12-09,2026-12,Wednesday,5,Pest Control,Medium,Hostel Office,9,Housekeeping,1,1,5.0,2026-12-14,3,500
+MGH-0970,Old MGH,2026-12-09,2026-12,Wednesday,6,Electrical,Medium,Online Portal,7,Housekeeping,0,0,,,3,500
+MGH-0971,Old MGH,2026-12-09,2026-12,Wednesday,2,Security,Medium,Online Portal,37,Housekeeping,0,1,2.0,2026-12-11,5,500
+MGH-0972,Old MGH,2026-12-09,2026-12,Wednesday,2,Electrical,High,Hostel Office,6,Hostel Administration,0,1,2.0,2026-12-11,5,500
+MGH-0973,Old MGH,2026-12-09,2026-12,Wednesday,1,Plumbing,Medium,Online Portal,3,IT Support,0,1,0.0,2026-12-09,5,500
+MGH-0974,Old MGH,2026-12-09,2026-12,Wednesday,2,Wi-Fi/Internet,Medium,Caretaker,23,Housekeeping,0,0,,,3,500
+MGH-0975,Old MGH,2026-12-09,2026-12,Wednesday,1,Wi-Fi/Internet,Low,Online Portal,17,Water Works,0,0,,,2,500
+MGH-0976,Old MGH,2026-12-09,2026-12,Wednesday,5,Wi-Fi/Internet,Low,Online Portal,1,IT Support,0,1,1.0,2026-12-10,3,500
+MGH-0977,Old MGH,2026-12-09,2026-12,Wednesday,6,Wi-Fi/Internet,Low,Online Portal,10,Hostel Administration,0,1,1.0,2026-12-10,4,500
+MGH-0978,Old MGH,2026-12-09,2026-12,Wednesday,2,Other,Low,Hostel Office,40,IT Support,0,1,0.0,2026-12-09,4,500
+MGH-0979,Old MGH,2026-12-09,2026-12,Wednesday,5,Wi-Fi/Internet,Low,Caretaker,27,Electrical,0,1,3.0,2026-12-12,5,500
+MGH-0980,Old MGH,2026-12-10,2026-12,Thursday,2,Wi-Fi/Internet,High,Caretaker,6,IT Support,0,0,,,1,500
+MGH-0981,Old MGH,2026-12-10,2026-12,Thursday,6,Wi-Fi/Internet,Medium,Caretaker,23,Water Works,0,1,2.0,2026-12-12,3,500
+MGH-0982,Old MGH,2026-12-10,2026-12,Thursday,6,Plumbing,Low,Hostel Office,4,Electrical,1,1,1.0,2026-12-11,4,500
+MGH-0983,Old MGH,2026-12-10,2026-12,Thursday,2,Furniture,Low,Online Portal,11,Electrical,0,1,4.0,2026-12-14,3,500
+MGH-0984,Old MGH,2026-12-10,2026-12,Thursday,3,Electrical,Medium,Hostel Office,10,IT Support,0,1,2.0,2026-12-12,2,500
+MGH-0985,Old MGH,2026-12-11,2026-12,Friday,6,Water Supply,High,Online Portal,8,Hostel Administration,0,0,,,1,500
+MGH-0986,Old MGH,2026-12-11,2026-12,Friday,3,Plumbing,Low,Online Portal,8,Housekeeping,0,1,1.0,2026-12-12,4,500
+MGH-0987,Old MGH,2026-12-11,2026-12,Friday,4,Other,Medium,Online Portal,7,IT Support,0,1,2.0,2026-12-13,3,500
+MGH-0988,Old MGH,2026-12-11,2026-12,Friday,6,Wi-Fi/Internet,Medium,Hostel Office,10,IT Support,0,1,10.0,2026-12-21,3,500
+MGH-0989,Old MGH,2026-12-11,2026-12,Friday,5,Mess/Food,Low,Caretaker,10,IT Support,0,0,,,1,500
+MGH-0990,Old MGH,2026-12-12,2026-12,Saturday,1,Wi-Fi/Internet,Medium,Hostel Office,10,Maintenance,0,1,0.0,2026-12-12,5,500
+MGH-0991,Old MGH,2026-12-12,2026-12,Saturday,3,Plumbing,High,Hostel Office,4,Housekeeping,0,1,2.0,2026-12-14,3,500
+MGH-0992,Old MGH,2026-12-12,2026-12,Saturday,1,Laundry,Low,Caretaker,12,Hostel Administration,0,1,1.0,2026-12-13,2,500
+MGH-0993,Old MGH,2026-12-12,2026-12,Saturday,2,Water Supply,Low,Phone,33,Hostel Administration,0,0,,,3,500
+MGH-0994,Old MGH,2026-12-12,2026-12,Saturday,3,Pest Control,High,Online Portal,6,Water Works,0,0,,,3,500
+MGH-0995,Old MGH,2026-12-13,2026-12,Sunday,1,Wi-Fi/Internet,Medium,Online Portal,17,Maintenance,1,1,1.0,2026-12-14,3,500
+MGH-0996,Old MGH,2026-12-13,2026-12,Sunday,6,Water Supply,Medium,Hostel Office,18,Housekeeping,0,1,6.0,2026-12-19,3,500
+MGH-0997,Old MGH,2026-12-13,2026-12,Sunday,2,Mess/Food,Medium,Hostel Office,2,Maintenance,1,1,1.0,2026-12-14,3,500
+MGH-0998,Old MGH,2026-12-13,2026-12,Sunday,5,Water Supply,Medium,Online Portal,3,Electrical,0,0,,,2,500
+MGH-0999,Old MGH,2026-12-13,2026-12,Sunday,6,Cleanliness,Medium,Online Portal,16,Hostel Administration,0,0,,,1,500
+MGH-1000,Old MGH,2026-12-13,2026-12,Sunday,3,Water Supply,Medium,Online Portal,7,Housekeeping,0,0,,,3,500
